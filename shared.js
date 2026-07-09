@@ -39,7 +39,6 @@
             <li><a href="/tub-to-shower-conversion-guide">Remodeling Guides</a></li>
             <li><a href="/zero-entry-vs-low-threshold">Accessible Shower Guide</a></li>
             <li><a href="/pricing.html">Cost Guide</a></li>
-          <li><a href="/pricing#financing">Financing Options</a></li>
             <li><a href="/healthcare-professionals">For Healthcare Professionals</a></li>
           </ul>
         </li>
@@ -50,6 +49,7 @@
           <ul class="nav-drop">
             <li><a href="/pricing.html">Cost Guide</a></li>
             <li><a href="/pricing.html#calculator">Instant Estimate</a></li>
+            <li><a href="/pricing#financing">Financing Options</a></li>
             <li><a href="/contact.html">Get My Exact Quote</a></li>
           </ul>
         </li>
