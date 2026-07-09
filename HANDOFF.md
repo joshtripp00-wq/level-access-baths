@@ -34,7 +34,7 @@ Then work inside `lab-site/`. The repo is public, so this always works.
 - **Phone:** (402) 234-8757  (tel:+14022348757)
 - **Email:** hello@levelaccessbaths.com
 - **Location:** Omaha, NE & surrounding (Bellevue, Papillion, La Vista, Elkhorn, Council Bluffs, Gretna, Millard, Plattsmouth)
-- **Pricing:** conversions "start around $6,000 all-in" with lifetime leak-free warranty. Grab bar package $650. NEVER itemize pricing.
+- **Pricing:** conversions "start around $10,000 all-in" with lifetime leak-free warranty. Grab bar package $650. NEVER itemize pricing.
 - **Owner installs personally** for now (true) — will add an install crew eventually, revisit "Owner-Installed" claims then.
 - **GA4 Measurement ID:** G-GF9SVX28W3 (clean LAB property; replaced old Revo Baths ID G-8WNGPBWT8H)
 

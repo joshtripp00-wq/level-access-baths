@@ -221,12 +221,12 @@ body { background: #111; font-family: 'DM Sans', sans-serif; color: var(--white)
       <div class="field"><label>Project Type</label>
         <select id="project-type" onchange="applyProjectPrice(this)">
           <option value="">— Select Project Type —</option>
-          <option value="12000">Tub-to-Shower Conversion</option>
-          <option value="12000">Bathtub Replacement</option>
-          <option value="12000" data-bf="true">Barrier-Free Shower Install</option>
-          <option value="12000" data-bf="true">Roll-In Shower Install</option>
-          <option value="12000">Walk-In Shower Upgrade</option>
-          <option value="650">Grab Bar Package Only</option>
+          <option value="10500">Tub-to-Shower Conversion</option>
+          <option value="10500">Bathtub Replacement</option>
+          <option value="13500">Barrier-Free Shower Install</option>
+          <option value="15500">Roll-In Shower Install</option>
+          <option value="11000">Walk-In Shower Upgrade</option>
+          <option value="750">Grab Bar Package Only</option>
           <option value="">Other</option>
         </select>
       </div>
@@ -264,7 +264,7 @@ body { background: #111; font-family: 'DM Sans', sans-serif; color: var(--white)
     <div class="grid-3" style="margin-bottom:1.2rem">
       <div class="field"><label>Shelving / Storage</label>
         <select id="shelf-type" onchange="toggleShelfFinish(this);applyShelfPrice(this)">
-          <option value="">None</option><option value="corner">Corner Shelf — +$175</option><option value="niche">Niche Insert — +$300</option>
+          <option value="">None</option><option value="corner">Corner Shelf — +$225</option><option value="niche">Niche Insert — +$400</option>
         </select>
       </div>
       <div class="field" id="shelf-finish-wrap" style="display:none"><label>Shelf / Niche Finish</label><select><option>Matte Black</option><option>White</option><option>Stainless</option></select></div>
@@ -280,7 +280,7 @@ body { background: #111; font-family: 'DM Sans', sans-serif; color: var(--white)
     <div class="grid-3">
       <div class="field"><label>Seat / Bench</label>
         <select id="seat-type" onchange="toggleSeatNotes(this);applySeatPrice(this)">
-          <option value="">None</option><option value="corner">Corner Seat — +$500</option><option value="fold">Fold-Down Seat — +$500</option><option value="bench">Full Bench Seat — +$500</option>
+          <option value="">None</option><option value="corner">Corner Seat — +$650</option><option value="fold">Fold-Down Seat — +$650</option><option value="bench">Full Bench Seat — +$650</option>
         </select>
       </div>
       <div class="field" id="seat-notes-wrap" style="display:none"><label>Seat Notes</label><input type="text" placeholder="Placement, weight rating, finish preference..."></div>
@@ -528,22 +528,22 @@ function applyProjectPrice(sel) {
   const isBF = opt.dataset.bf === 'true';
   const bp = document.getElementById('base-price');
   bp.value = price > 0 ? price : '';
-  setNamedUpcharge('ucIdProjectBF','Barrier-Free / Roll-In Upgrade', isBF ? 1200 : 0);
+  setNamedUpcharge('ucIdProjectBF','Barrier-Free / Roll-In Upgrade', isBF ? 2000 : 0);
   recalc(); calcDuration();
 }
-function applyCastIronUpcharge(val) { setNamedUpcharge('ucIdCastIron','Cast Iron / Metal Tear-Out', val==='cast_iron' ? 350 : 0); }
+function applyCastIronUpcharge(val) { setNamedUpcharge('ucIdCastIron','Cast Iron / Metal Tear-Out', val==='cast_iron' ? 500 : 0); }
 function applyShelfPrice(sel) {
-  const map={corner:175,niche:300}, label={corner:'Corner Shelf',niche:'Niche Insert'};
+  const map={corner:225,niche:400}, label={corner:'Corner Shelf',niche:'Niche Insert'};
   const amt = map[sel.value]||0;
   const finish = document.querySelector('#shelf-finish-wrap select');
   const finishLabel = (finish && amt>0) ? ' — '+finish.value : '';
   setNamedUpcharge('ucIdShelf', (label[sel.value]||'Shelf')+finishLabel, amt);
   calcDuration();
 }
-function applyDoorPrice(sel) { setNamedUpcharge('ucIdDoor','Shower Door Upgrade', sel.value==='door' ? 1000 : 0); calcDuration(); }
+function applyDoorPrice(sel) { setNamedUpcharge('ucIdDoor','Shower Door Upgrade', sel.value==='door' ? 1250 : 0); calcDuration(); }
 function applySeatPrice(sel) {
   const label={corner:'Corner Seat',fold:'Fold-Down Seat',bench:'Full Bench Seat'};
-  setNamedUpcharge('ucIdSeat', label[sel.value]||'Seat', sel.value ? 500 : 0);
+  setNamedUpcharge('ucIdSeat', label[sel.value]||'Seat', sel.value ? 650 : 0);
   calcDuration();
 }
 function toggleShelfFinish(sel) {

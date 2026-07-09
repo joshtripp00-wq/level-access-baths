@@ -36,10 +36,11 @@
             <svg class="nav-chev" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4l4 4 4-4"/></svg>
           </a>
           <ul class="nav-drop">
-            <li><a href="/learning.html">Remodeling Guides</a></li>
-            <li><a href="/learning.html">Accessible Shower Guide</a></li>
+            <li><a href="/tub-to-shower-conversion-guide">Remodeling Guides</a></li>
+            <li><a href="/zero-entry-vs-low-threshold">Accessible Shower Guide</a></li>
             <li><a href="/pricing.html">Cost Guide</a></li>
-            <li><a href="/learning.html">For Healthcare Professionals</a></li>
+          <li><a href="/pricing#financing">Financing Options</a></li>
+            <li><a href="/healthcare-professionals">For Healthcare Professionals</a></li>
           </ul>
         </li>
         <li>
@@ -62,7 +63,7 @@
             <li><a href="/contact.html">Contact</a></li>
           </ul>
         </li>
-        <li><a href="/builds.html" style="color:var(--gold);font-weight:600">Builds <span style="font-size:9px;background:var(--gold);color:var(--navy);padding:2px 7px;border-radius:100px;font-weight:700;letter-spacing:.06em;vertical-align:middle;margin-left:2px">COMING SOON</span></a></li>
+        <li><a href="/builds.html" style="color:var(--gold);font-weight:600">Builds <span style="font-size:9px;background:var(--gold);color:var(--navy);padding:2px 7px;border-radius:100px;font-weight:700;letter-spacing:.06em;vertical-align:middle;margin-left:2px">Coming Soon</span></a></li>
       <li><a href="/contact.html" class="nav-cta-btn">Free Consultation</a></li>
       <li><a href="/portal.html" style="display:inline-flex;align-items:center;gap:6px;background:rgba(197,165,90,.12);border:1px solid rgba(197,165,90,.3);color:var(--gold);padding:7px 14px;border-radius:100px;font-size:12.5px;font-weight:700">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>My Project</a></li>
@@ -111,18 +112,18 @@
         <ul>
           <li><a href="/zero-entry-showers">Zero-Entry Showers</a></li>
           <li><a href="/walk-in-showers">Walk-In Showers</a></li>
-          <li><a href="/services.html">Tub-to-Shower</a></li>
-          <li><a href="/services.html">ADA Remodeling</a></li>
-          <li><a href="/services.html">Aging-in-Place</a></li>
+          <li><a href="/tub-to-shower-conversion">Tub-to-Shower</a></li>
+          <li><a href="/ada-bathroom-remodeling">ADA Remodeling</a></li>
+          <li><a href="/aging-in-place-bathrooms">Aging-in-Place</a></li>
           <li><a href="/services.html">Safety Accessories</a></li>
         </ul>
       </div>
       <div class="ft-col">
         <h4>Learn</h4>
         <ul>
-          <li><a href="/learning.html">Remodeling Guides</a></li>
+          <li><a href="/tub-to-shower-conversion-guide">Remodeling Guides</a></li>
           <li><a href="/pricing.html">Cost Guide</a></li>
-          <li><a href="/learning.html">For Healthcare Pros</a></li>
+          <li><a href="/healthcare-professionals">For Healthcare Pros</a></li>
           <li><a href="/gallery.html">Project Gallery</a></li>
         </ul>
       </div>

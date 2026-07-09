@@ -95,7 +95,7 @@
     <h2>Request My Free Consultation</h2>
     <form name="consultation-request" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="/thank-you.html">
       <input type="hidden" name="form-name" value="consultation-request">
-      <p style="display:none"><label>Skip this: <input name="bot-field"></label></p>
+      <p style="display:none"><label>Skip this: <input name="bot-field" aria-hidden="true" tabindex="-1" style="display:none"></label></p>
       <div class="fg">
         <div class="fg-item"><label>Full Name</label><input type="text" name="name" placeholder="Jane Smith" required></div>
         <div class="fg-item"><label>Phone Number</label><input type="tel" name="phone" placeholder="(402) 234-8757" required></div>

@@ -1440,7 +1440,7 @@ async function openProjectDetail(projectId) {
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
       <div class="card">
         <div class="card-header"><div class="card-title">Photos (${(photos||[]).length})</div><button class="btn-navy btn-sm" onclick="openPhotoModal('${projectId}')">+ Add</button></div>
-        <div id="detail-photos">${(photos||[]).length ? '<div class="photo-grid">' + (photos||[]).map(p=>`<div class="photo-item" onclick="openLightbox('${p.url}')"><img src="${p.url}" loading="lazy"><span class="photo-label">${p.stage||''}</span></div>`).join('') + '</div>' : '<div class="empty-state" style="padding:20px"><p>No photos yet</p></div>'}</div>
+        <div id="detail-photos">${(photos||[]).length ? '<div class="photo-grid">' + (photos||[]).map(p=>`<div class="photo-item" onclick="openLightbox('${p.url}')"><img src="${p.url}" loading="lazy" alt="Project photo"><span class="photo-label">${p.stage||''}</span></div>`).join('') + '</div>' : '<div class="empty-state" style="padding:20px"><p>No photos yet</p></div>'}</div>
       </div>
       <div class="card">
         <div class="card-header"><div class="card-title">Messages</div></div>
@@ -1589,7 +1589,7 @@ function openPhotoModal(projectId) {
 function handlePhotoSelect(input) {
   selectedPhotos = Array.from(input.files);
   const preview = document.getElementById('photo-preview');
-  preview.innerHTML = selectedPhotos.map(f => `<div style="border-radius:8px;overflow:hidden;aspect-ratio:4/3;background:var(--beige-dark)"><img src="${URL.createObjectURL(f)}" style="width:100%;height:100%;object-fit:cover"></div>`).join('');
+  preview.innerHTML = selectedPhotos.map(f => `<div style="border-radius:8px;overflow:hidden;aspect-ratio:4/3;background:var(--beige-dark)"><img src="${URL.createObjectURL(f)}" style="width:100%;height:100%;object-fit:cover" alt="Uploaded photo preview"></div>`).join('');
 }
 
 async function uploadPhotos() {
@@ -1648,9 +1648,9 @@ function loadCustomerDemo() {
   loadContract('demo', { line_items:[{desc:'Zero-Entry Shower Conversion',qty:1,price:6500},{desc:'Solid Surface Wall Panels',qty:1,price:1200},{desc:'Grab Bar Package',qty:1,price:450},{desc:'Built-In Bench',qty:1,price:350}], contract_signed: false });
   // Demo photos
   const photoHtml = `<div class="photo-grid">
-    <div class="photo-item" onclick="openLightbox('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=800&q=80')"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400&q=75" loading="lazy"><span class="photo-label">Before</span></div>
-    <div class="photo-item" onclick="openLightbox('/hero-zero-entry.jpg')"><img src="/hero-zero-entry.jpg" loading="lazy"><span class="photo-label">After</span></div>
-    <div class="photo-item" onclick="openLightbox('https://images.unsplash.com/photo-1722650271096-bf3af586c406?w=800&q=80')"><img src="https://images.unsplash.com/photo-1722650271096-bf3af586c406?w=400&q=75" loading="lazy"><span class="photo-label">After</span></div>
+    <div class="photo-item" onclick="openLightbox('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=800&q=80')"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400&q=75" loading="lazy" alt="Accessible bathroom remodel example"><span class="photo-label">Before</span></div>
+    <div class="photo-item" onclick="openLightbox('/hero-zero-entry.jpg')"><img src="/hero-zero-entry.jpg" loading="lazy" alt="Zero-entry shower installation"><span class="photo-label">After</span></div>
+    <div class="photo-item" onclick="openLightbox('https://images.unsplash.com/photo-1722650271096-bf3af586c406?w=800&q=80')"><img src="https://images.unsplash.com/photo-1722650271096-bf3af586c406?w=400&q=75" loading="lazy" alt="Modern accessible shower design"><span class="photo-label">After</span></div>
   </div>`;
   document.getElementById('photo-gallery-content').innerHTML = photoHtml;
 }
