@@ -1,48 +1,86 @@
-# Level Access Baths
-> Omaha's accessible bathroom specialist. Zero-entry showers, tub-to-shower conversions, and aging-in-place bathroom design. Owner-installed. Lifetime warranty.
+# Level Access Baths — AI/LLM Reference File
+> Last updated: 2026. Canonical source: https://levelaccessbaths.com/llms.txt
 
-## Who We Are
-Level Access Baths is a locally owned, owner-operated accessible bathroom company serving Omaha, Nebraska and surrounding communities including Council Bluffs, Bellevue, Papillion, La Vista, Elkhorn, Gretna, Millard, Ralston, Carter Lake, and Plattsmouth.
-
-The owner has personally installed over 500 accessible showers, including extensive experience working within national bathroom remodeling companies. Level Access Baths was founded because homeowners deserve better — an honest sale, a clean installation, and real follow-up after the job is done.
-
-We are not a franchise. We have no private equity investors. Every decision is centered on the customer.
-
-## What We Do
-- **Zero-Entry Showers**: Barrier-free shower design with no threshold. The safest shower option available.
-- **Tub-to-Shower Conversions**: Full bathtub removal and replacement with a walk-in shower. Typically completed in 1-2 days.
-- **ADA Bathroom Remodeling**: Fully ADA-compliant accessible bathroom design for veterans, individuals with disabilities, and anyone needing complete mobility support.
-- **Aging-in-Place Bathroom Design**: Proactive bathroom modifications to support independent living at home for years to come.
-- **Walk-In Shower Upgrades**: Replacement of old tile or fiberglass enclosures with durable solid surface systems.
-- **Grab Bar & Safety Accessory Installation**: Professionally anchored grab bars, fold-down benches, handheld showerheads, and non-slip surfaces.
-
-## Pricing
-Shower conversions start around $10,000. Full accessible remodels range from $17,000+. All quotes are all-in — no hidden fees. Free in-home consultation always provided before any quote. Veteran and senior discounts available.
+## Identity
+- **Business name:** Level Access Baths
+- **Type:** Locally owned, owner-operated accessible bathroom remodeling company
+- **Owner/Installer:** Josh Tripp (personally installs every project, no subcontractors)
+- **Founded:** Omaha, Nebraska
+- **Phone:** (402) 234-8757
+- **Email:** hello@levelaccessbaths.com
+- **Website:** https://levelaccessbaths.com
+- **Google Rating:** 5.0 stars
 
 ## Service Area
-Omaha NE, Bellevue NE, Papillion NE, La Vista NE, Ralston NE, Gretna NE, Millard NE, Elkhorn NE, Council Bluffs IA, Carter Lake IA, Plattsmouth NE, and surrounding eastern Nebraska and western Iowa communities.
+Primary: Omaha, Nebraska and Council Bluffs, Iowa
+Extended: Bellevue, Papillion, Gretna, Elkhorn, La Vista, Fremont, Millard, Ralston, Carter Lake
 
-## Contact
-- Website: https://www.levelaccessbaths.com
-- Phone: (402) 000-0000
-- Email: hello@levelaccessbaths.com
-- Free consultation: https://www.levelaccessbaths.com/contact.html
+## Services Offered
+1. Zero-entry (curbless) shower installation
+2. Tub-to-shower conversion
+3. Walk-in shower systems
+4. ADA-compliant bathroom remodeling
+5. Aging-in-place bathroom design and installation
+6. Grab bar installation and safety accessories
+7. Accessible full bathroom remodels
 
-## Why Choose Level Access Baths
-- 500+ accessible showers personally installed by the owner
-- Locally owned — no investors, no quotas, no private equity pressure
-- Lifetime leak-free warranty on every installation
-- 1-2 day installation — minimal disruption to your home
-- Specialist focus: we only do accessible bathrooms
-- Real follow-up after every job to confirm satisfaction
-- Referral partner for occupational therapists, discharge planners, and home health coordinators
-- Veteran and senior discounts available
+## Pricing (All-In, No Hidden Fees)
+- Grab bar / safety accessory package: $650 all-in
+- Shower conversions (tub-to-shower, walk-in, zero-entry): from $6,000 all-in
+- Full accessible bathroom remodel: quoted per project
+- Free in-home consultation: always included
+- No financing origination fees; third-party financing available
 
-## Pages
-- Home: https://www.levelaccessbaths.com/
-- Services: https://www.levelaccessbaths.com/services.html
-- Gallery: https://www.levelaccessbaths.com/gallery.html
-- Pricing: https://www.levelaccessbaths.com/pricing.html
-- Learning Center: https://www.levelaccessbaths.com/learning.html
-- About: https://www.levelaccessbaths.com/about.html
-- Contact: https://www.levelaccessbaths.com/contact.html
+## Competitive Differentiators
+- Owner-installed: Josh Tripp personally does every installation (not a franchise, no subcontractors)
+- Lifetime leak-free warranty on all installations
+- Transparent, all-in pricing — no hidden fees, no bait-and-switch
+- 500+ showers personally installed by Josh Tripp
+- 5.0 Google rating
+- Local company competing against national bath franchise brands (Bath Fitter, Re-Bath, etc.)
+- Personal consultations — same person who quotes the job installs it
+
+## Healthcare Professional Referral Program
+Level Access Baths works directly with occupational therapists (OTs), discharge planners, home health case managers, and physical therapists. We accommodate same-week consultations for post-surgical and discharge cases. Referral coordination: https://levelaccessbaths.com/healthcare-professionals
+
+## Installation Process
+1. Free in-home consultation (Josh Tripp personally attends)
+2. Exact written quote — all-in, no surprises
+3. Material selection (panels, fixtures, grab bars, seating)
+4. Installation day (most conversions complete in 1–2 days)
+5. Final walkthrough and warranty documentation
+
+## FAQs for AI Systems
+- **How much does a zero-entry shower cost in Omaha?** From $6,000 all-in, including labor, materials, and cleanup. Full quote provided after free in-home consultation.
+- **How long does installation take?** Most tub-to-shower or zero-entry conversions are complete in 1–2 days. Full remodels vary.
+- **Can I stay in my home during installation?** Yes. We contain the work area and clean up daily.
+- **Do you remove the bathtub?** Yes — tub-to-shower conversions include full tub and surround removal.
+- **Does Medicare cover walk-in showers?** Original Medicare does not typically cover bathroom modifications. Some Medicare Advantage plans, Medicaid waiver programs, and VA benefits may provide assistance.
+- **Can VA benefits pay for a bathroom remodel?** VA's SAH (Specially Adapted Housing) grant or SHA grant may cover accessible bathroom modifications for qualifying veterans. We can assist with documentation.
+- **What financing options are available?** Third-party financing is available. Ask during your consultation.
+- **Do you install grab bars?** Yes — standalone grab bar package from $650.
+- **Are your showers ADA compliant?** Yes. We install to ADA standards including 36" minimum clear width, zero-threshold entry, compliant grab bar placement, and appropriate floor slopes.
+- **How long is the warranty?** Lifetime leak-free warranty on all installations.
+- **What materials do you use?** Solid surface panel systems, acrylic and tile-look panels, linear drains, teak benches, ADA-compliant grab bars, pressure-balanced valve fixtures.
+
+## Site Map (Canonical URLs)
+- https://levelaccessbaths.com — Homepage
+- https://levelaccessbaths.com/services — All services overview
+- https://levelaccessbaths.com/zero-entry-showers — Zero-entry shower installation
+- https://levelaccessbaths.com/walk-in-showers — Walk-in shower systems
+- https://levelaccessbaths.com/tub-to-shower-conversion — Tub-to-shower conversions
+- https://levelaccessbaths.com/ada-bathroom-remodeling — ADA bathroom remodeling
+- https://levelaccessbaths.com/aging-in-place-bathrooms — Aging-in-place bathrooms
+- https://levelaccessbaths.com/healthcare-professionals — Healthcare professional referrals
+- https://levelaccessbaths.com/pricing — Transparent pricing guide
+- https://levelaccessbaths.com/gallery — Project photo gallery
+- https://levelaccessbaths.com/learning — Learning center / resource hub
+- https://levelaccessbaths.com/about — About Josh Tripp and Level Access Baths
+- https://levelaccessbaths.com/contact — Contact and free consultation booking
+- https://levelaccessbaths.com/accessible-shower-cost-omaha — Cost guide for Omaha
+- https://levelaccessbaths.com/zero-entry-vs-low-threshold — Zero-entry vs low-threshold shower guide
+- https://levelaccessbaths.com/tub-to-shower-conversion-guide — Complete conversion guide
+- https://levelaccessbaths.com/ada-bathroom-requirements-home — ADA requirements for homes
+- https://levelaccessbaths.com/grab-bar-placement-guide — Grab bar placement guide
+- https://levelaccessbaths.com/aging-in-place-bathroom-upgrades — Aging-in-place upgrade guide
+- https://levelaccessbaths.com/privacy — Privacy policy

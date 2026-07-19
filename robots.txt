@@ -3,3 +3,31 @@ Allow: /
 Disallow: /thank-you.html
 
 Sitemap: https://www.levelaccessbaths.com/sitemap.xml
+
+# AI search crawlers — explicitly allowed for LLM/AI discoverability
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
