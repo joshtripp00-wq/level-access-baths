@@ -39,7 +39,7 @@ const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBh
   --beige: #f3efe9;
   --beige-dark: #e5ded3;
   --white: #ffffff;
-  --text: #1a2744; --text-mid: #3a4f5e; --text-light: #6b7e8c; --text-muted: #9aabb6;
+  --text: #141d33; --text-mid: #3a4f5e; --text-light: #6b7e8c; --text-muted: #9aabb6;
   --border: #ddd8cf; --border-light: #ede8e0;
   --success: #22c55e; --warning: #f59e0b; --danger: #ef4444; --info: #3b82f6;
   --r: 12px; --rl: 20px;
@@ -49,7 +49,7 @@ const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBh
 }
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
-body { font-family: 'Outfit', sans-serif; background: #1a2744; color: var(--text); min-height: 100vh; }
+body { font-family: 'Outfit', sans-serif; background: #141d33; color: var(--text); min-height: 100vh; }
 h1,h2,h3,h4 { font-family: 'Cormorant Garamond', serif; line-height: 1.2; }
 a { text-decoration: none; color: inherit; }
 button { font-family: 'Outfit', sans-serif; cursor: pointer; }
@@ -70,7 +70,7 @@ img { max-width: 100%; display: block; }
 ══════════════════════════════ */
 #screen-auth {
   display: flex; align-items: center; justify-content: center;
-  min-height: 100vh; background: #1a2744;
+  min-height: 100vh; background: #141d33;
   position: relative; overflow: hidden;
 }
 #screen-auth::before {
@@ -1206,7 +1206,7 @@ function initSignatureCanvas() {
     const canvas = document.getElementById('sigCanvas');
     if (!canvas) return;
     sigCtx = canvas.getContext('2d');
-    sigCtx.strokeStyle = '#1a2744';
+    sigCtx.strokeStyle = '#141d33';
     sigCtx.lineWidth = 2;
     sigCtx.lineCap = 'round';
     sigCtx.lineJoin = 'round';
