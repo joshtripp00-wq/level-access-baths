@@ -89,3 +89,14 @@ Josh is adding a commissioned salesperson, framed as an **"Accessibility Special
 - "Meet Your Specialist" section could be added once the salesperson is hired
 - hello@ email forwarding confirmation
 - Level Access Builds (sister company) further development TBD
+
+---
+
+## DEC 9 2026 — Full overhaul (navy+orange rebrand + de-AI'd copy)
+
+See OVERHAUL-CHANGELOG.md for the full list. Summary:
+- Rebranded navy+gold → **navy + orange** with the new black/orange LAB logo. Tokens: `--navy #141d33`, `--orange #ef5a0c`, `--orange-bright #fe6403`. Logo files: `logo-full-navy.png` (nav), `logo-full-reversed.png`/`logo-full-white.png` (footer), `favicon.png`.
+- **Rewrote all customer-facing copy** to kill AI tells (em-dash rhythm, cutesy italic headline words, triplet cadence, filler reassurance). Voice = plain, specific, installer-who's-done-500. Learning Center guides left alone (good SEO long-form).
+- Positioning = founder-led "built to one standard," scales as Josh grows a crew/expands cities. Dropped "person who quotes you installs it."
+- **Deleted stray committed artifacts** — delete these in GitHub too: `lab-site-deploy-flat_3/4/5.zip`, `lab-site-deploy-flat 4/`.
+- NOT deployed. Josh waits until everything's done. Live repo is still pre-rebrand.

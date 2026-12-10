@@ -10,7 +10,7 @@
 <style>
 *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
 :root {
-  --ink:#0c0c0c; --fog:#2a2a2a; --stone:#666; --cream:#f0ece4; --gold:#c8a96e; --gold-lt:#e0c48a;
+  --ink:#0c0c0c; --fog:#2a2a2a; --stone:#666; --cream:#f0ece4; --gold:#ef5a0c; --gold-lt:#ff8a4d;
 }
 html { scroll-behavior:smooth; }
 body { background:var(--ink); color:var(--cream); font-family:"DM Mono",monospace; font-weight:300; overflow-x:hidden; }
@@ -20,15 +20,15 @@ body::after { content:""; position:fixed; inset:0; pointer-events:none; z-index:
 /* HEADER */
 header { padding:2rem 3rem; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid rgba(255,255,255,0.07); animation:fadeDown 0.8s ease both; }
 .logo-name { font-family:"Cormorant Garamond",serif; font-size:1.5rem; font-weight:600; letter-spacing:0.06em; }
-.logo-sub { font-size:0.54rem; letter-spacing:0.28em; text-transform:uppercase; color:var(--gold); margin-top:0.15rem; }
+.logo-sub { font-size:0.54rem; letter-spacing:0.28em; text-transform:uppercase; color:var(--orange); margin-top:0.15rem; }
 .badge { font-size:0.54rem; letter-spacing:0.2em; text-transform:uppercase; border:1px solid var(--fog); color:var(--stone); padding:0.4rem 0.9rem; }
 
 /* HERO */
 .hero { padding:7rem 3rem 5rem; max-width:1100px; margin:0 auto; animation:fadeUp 1s ease 0.2s both; }
-.eyebrow { font-size:0.56rem; letter-spacing:0.32em; text-transform:uppercase; color:var(--gold); display:flex; align-items:center; gap:1rem; margin-bottom:1.8rem; }
-.eyebrow::before { content:""; width:36px; height:1px; background:var(--gold); display:block; }
+.eyebrow { font-size:0.56rem; letter-spacing:0.32em; text-transform:uppercase; color:var(--orange); display:flex; align-items:center; gap:1rem; margin-bottom:1.8rem; }
+.eyebrow::before { content:""; width:36px; height:1px; background:var(--orange); display:block; }
 h1 { font-family:"Cormorant Garamond",serif; font-size:clamp(3.2rem,7vw,6.5rem); font-weight:300; line-height:1.0; }
-h1 em { font-style:italic; color:var(--gold); }
+h1 em { font-style:italic; color:var(--orange); }
 .hero-body { margin-top:2rem; font-size:0.7rem; color:var(--stone); line-height:1.85; max-width:520px; letter-spacing:0.05em; }
 
 /* SECTION LABEL */
@@ -81,19 +81,19 @@ h1 em { font-style:italic; color:var(--gold); }
 
 /* VALUE STRIP */
 .vals { border-top:1px solid rgba(255,255,255,0.06); border-bottom:1px solid rgba(255,255,255,0.06); padding:2.5rem 3rem; max-width:1100px; margin:3rem auto 0; display:grid; grid-template-columns:repeat(4,1fr); gap:2rem; animation:fadeUp 1s ease 0.7s both; }
-.v-num { font-family:"Cormorant Garamond",serif; font-size:2.5rem; font-weight:300; color:var(--gold); line-height:1; }
+.v-num { font-family:"Cormorant Garamond",serif; font-size:2.5rem; font-weight:300; color:var(--orange); line-height:1; }
 .v-lbl { font-size:0.52rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--stone); margin-top:0.28rem; line-height:1.6; }
 
 /* CAPTURE */
 .capture { padding:6rem 3rem 5rem; max-width:600px; margin:0 auto; text-align:center; animation:fadeUp 1s ease 0.8s both; }
-.cap-eye { font-size:0.54rem; letter-spacing:0.32em; text-transform:uppercase; color:var(--gold); margin-bottom:1.5rem; }
+.cap-eye { font-size:0.54rem; letter-spacing:0.32em; text-transform:uppercase; color:var(--orange); margin-bottom:1.5rem; }
 .cap-h { font-family:"Cormorant Garamond",serif; font-size:clamp(2rem,4.5vw,3.4rem); font-weight:300; line-height:1.15; margin-bottom:1.1rem; }
-.cap-h em { font-style:italic; color:var(--gold); }
+.cap-h em { font-style:italic; color:var(--orange); }
 .cap-p { font-size:0.66rem; color:var(--stone); line-height:1.85; letter-spacing:0.05em; margin-bottom:2.5rem; }
 .email-row { display:flex; border:1px solid var(--fog); max-width:420px; margin:0 auto 0.85rem; }
 .email-row input { flex:1; background:transparent; border:none; outline:none; padding:0.9rem 1rem; font-family:"DM Mono",monospace; font-size:0.62rem; letter-spacing:0.06em; color:var(--cream); }
 .email-row input::placeholder { color:var(--stone); }
-.email-row button { background:var(--gold); border:none; padding:0.9rem 1.3rem; font-family:"DM Mono",monospace; font-size:0.52rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--ink); cursor:pointer; transition:background 0.2s; white-space:nowrap; }
+.email-row button { background:var(--orange); border:none; padding:0.9rem 1.3rem; font-family:"DM Mono",monospace; font-size:0.52rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--ink); cursor:pointer; transition:background 0.2s; white-space:nowrap; }
 .email-row button:hover { background:var(--gold-lt); }
 .cap-fine { font-size:0.48rem; letter-spacing:0.12em; color:var(--fog); }
 
@@ -102,7 +102,7 @@ footer { padding:2rem 3rem; border-top:1px solid rgba(255,255,255,0.06); display
 .f-brand { font-family:"Cormorant Garamond",serif; font-size:1rem; letter-spacing:0.06em; }
 .f-sub { font-size:0.48rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--stone); margin-top:0.2rem; }
 .f-right { font-size:0.48rem; letter-spacing:0.14em; color:var(--fog); text-align:right; line-height:1.85; }
-.f-right a { color:var(--gold); text-decoration:none; }
+.f-right a { color:var(--orange); text-decoration:none; }
 
 /* ANIMS */
 @keyframes fadeDown { from{opacity:0;transform:translateY(-18px)}to{opacity:1;transform:translateY(0)} }
@@ -171,7 +171,7 @@ footer { padding:2rem 3rem; border-top:1px solid rgba(255,255,255,0.06); display
     <div class="card-info">
       <div class="style-tag">Modern / Contemporary</div>
       <div class="card-title">Clean lines.<br>Wide open plan.</div>
-      <div class="card-desc">Striking architecture without sacrificing livability. Zero-step entry, wide doorways, and open-concept layouts designed to move with you — now and for decades to come.</div>
+      <div class="card-desc">Homes that look sharp and are easy to live in. Zero-step entry, wide doorways, and open layouts that still work when getting around gets harder.</div>
       <div class="feats">
         <div class="feat">Zero-step entry, all access points</div>
         <div class="feat">36"+ doorways throughout</div>

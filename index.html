@@ -200,14 +200,20 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root {
-  --navy: #1a2744;
-  --navy-mid: #243352;
-  --gold: #c5a55a;
-  --gold-light: #d9be80;
-  --gold-pale: #f5edda;
-  --cream: #f9f6f1;
-  --beige: #f0ebe1;
-  --beige-dark: #e0d8cc;
+  --navy: #141d33;
+  --navy-mid: #1f2b47;
+  --navy-deep: #0d1424;
+  --orange: #ef5a0c;
+  --orange-bright: #fe6403;
+  --orange-dark: #c9490a;
+  --orange-soft: #ff8a4d;
+  --orange-pale: #fdece1;
+  --gold: #ef5a0c;
+  --gold-light: #ff8a4d;
+  --gold-pale: #fdece1;
+  --cream: #faf8f5;
+  --beige: #f3efe9;
+  --beige-dark: #e5ded3;
   --dark: #0e1826;
   --white: #ffffff;
   --text: #1a2744;
@@ -221,9 +227,9 @@
   --shl: 0 20px 70px rgba(26,39,68,.14);
   --ease: cubic-bezier(.4,0,.2,1);
   /* alias spa → gold for accent roles */
-  --spa: #c5a55a;
-  --spa-light: #d9be80;
-  --spa-pale: #f5edda;
+  --spa: #ef5a0c;
+  --spa-light: #ff8a4d;
+  --spa-pale: #fdece1;
   --navy-mid: #243352;
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -243,7 +249,7 @@ button{font-family:'Outfit',sans-serif;cursor:pointer}
 nav{display:flex;align-items:center;justify-content:space-between;height:70px;max-width:1200px;margin:0 auto;padding:0 24px;gap:32px}
 .logo{display:flex;align-items:center;gap:10px;flex-shrink:0}
 .logo-name{font-family:'DM Sans','Outfit',sans-serif;font-size:13px;font-weight:700;color:var(--navy);letter-spacing:.15em;line-height:1.2}
-.logo-sub{font-size:8.5px;font-weight:600;letter-spacing:.18em;color:var(--gold);display:block;margin-top:2px;opacity:.85}
+.logo-sub{font-size:8.5px;font-weight:600;letter-spacing:.18em;color:var(--orange);display:block;margin-top:2px;opacity:.85}
 .nav-links{display:flex;align-items:center;gap:2px;list-style:none}
 .nav-links a{padding:8px 13px;font-size:13.5px;font-weight:500;color:var(--text-mid);border-radius:8px;transition:all .2s;white-space:nowrap;display:flex;align-items:center;gap:4px}
 .nav-links a:hover,.nav-links li:hover>a{background:var(--beige);color:var(--navy)}
@@ -254,7 +260,7 @@ nav{display:flex;align-items:center;justify-content:space-between;height:70px;ma
 .drop a{display:block;padding:9px 13px;font-size:13.5px;color:var(--text-mid);border-radius:8px;transition:all .2s}
 .drop a:hover{background:var(--beige);color:var(--spa);padding-left:16px}
 .nav-cta{background:var(--navy)!important;color:#fff!important;padding:10px 20px!important;border-radius:10px!important;font-weight:600!important;transition:all .2s!important}
-.nav-cta:hover{background:var(--gold)!important;color:var(--navy)!important;transform:translateY(-1px)}
+.nav-cta:hover{background:var(--orange)!important;color:var(--navy)!important;transform:translateY(-1px)}
 .hbg{display:none;background:none;border:none;flex-direction:column;gap:5px;padding:8px}
 .hbg span{display:block;width:22px;height:2px;background:var(--navy);border-radius:2px}
 
@@ -263,20 +269,20 @@ nav{display:flex;align-items:center;justify-content:space-between;height:70px;ma
 .hero-video-wrap{position:absolute;inset:0;overflow:hidden;z-index:0}
 .hero-video-wrap video{width:100%;height:100%;object-fit:cover;opacity:.55}
 .hero-canvas{position:absolute;inset:0;z-index:1;pointer-events:none}
-.hero-overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(26,39,68,.88) 0%,rgba(26,39,68,.58) 55%,rgba(197,165,90,.12) 100%);z-index:2}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(26,39,68,.88) 0%,rgba(26,39,68,.58) 55%,rgba(239,90,12,.12) 100%);z-index:2}
 .hero-content{position:relative;z-index:3;max-width:1200px;margin:0 auto;padding:60px 24px 40px;width:100%;flex:1;display:flex;flex-direction:column;justify-content:center}
 .hero-pill{display:inline-flex;align-items:center;gap:8px;background:rgba(77,127,128,.2);border:1px solid rgba(77,127,128,.45);color:var(--spa-light);padding:6px 14px;border-radius:100px;font-size:11.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;margin-bottom:28px;opacity:0;animation:fadeUp .8s .2s var(--ease) forwards;width:fit-content}
 .hero-pill span{width:6px;height:6px;background:var(--spa-light);border-radius:50%;display:inline-block}
 .hero h1{font-size:clamp(44px,7vw,88px);color:#fff;letter-spacing:-.03em;margin-bottom:22px;opacity:0;animation:fadeUp .9s .35s var(--ease) forwards;line-height:1.07}
-.hero h1 em{font-style:italic;color:var(--gold-light)}
+.hero h1 em{font-style:italic;color:var(--orange-soft)}
 .hero p{font-size:18px;color:rgba(255,255,255,.78);max-width:560px;line-height:1.72;margin-bottom:40px;opacity:0;animation:fadeUp .9s .5s var(--ease) forwards}
 .hero-btns{display:flex;gap:14px;flex-wrap:wrap;opacity:0;animation:fadeUp .9s .65s var(--ease) forwards}
 .hero-finder{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;background:rgba(255,255,255,.1);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:16px 20px;margin-top:24px;opacity:0;animation:fadeUp .9s .78s var(--ease) forwards}
 .hero-finder-label{font-size:14px;font-weight:500;color:rgba(255,255,255,.8);white-space:nowrap;flex-shrink:0}
 .hero-finder-select{appearance:none;-webkit-appearance:none;background:rgba(255,255,255,.94) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%231a2744' stroke-width='2.5'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center;background-size:16px;border:none;border-radius:9px;padding:11px 38px 11px 14px;font-family:'DM Sans','Outfit',sans-serif;font-size:13.5px;font-weight:600;color:var(--navy);cursor:pointer;min-width:250px;outline:none;transition:box-shadow .2s}
-.hero-finder-select:focus{box-shadow:0 0 0 3px rgba(197,165,90,.5)}
-.hero-finder-btn{background:var(--gold);color:var(--navy);border:none;border-radius:9px;padding:11px 22px;font-family:'DM Sans','Outfit',sans-serif;font-size:14px;font-weight:700;cursor:pointer;transition:all .22s;white-space:nowrap;flex-shrink:0}
-.hero-finder-btn:hover{background:#fff;transform:translateY(-1px);box-shadow:0 6px 20px rgba(197,165,90,.35)}
+.hero-finder-select:focus{box-shadow:0 0 0 3px rgba(239,90,12,.5)}
+.hero-finder-btn{background:var(--orange);color:var(--navy);border:none;border-radius:9px;padding:11px 22px;font-family:'DM Sans','Outfit',sans-serif;font-size:14px;font-weight:700;cursor:pointer;transition:all .22s;white-space:nowrap;flex-shrink:0}
+.hero-finder-btn:hover{background:#fff;transform:translateY(-1px);box-shadow:0 6px 20px rgba(239,90,12,.35)}
 .btn-spa{display:inline-flex;align-items:center;gap:9px;background:var(--spa);color:#fff;padding:16px 30px;border-radius:12px;font-size:15px;font-weight:600;border:2px solid transparent;transition:all .25s var(--ease);position:relative;overflow:hidden}
 .btn-spa::after{content:'';position:absolute;inset:0;background:rgba(255,255,255,.15);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
 .btn-spa:hover::after{transform:scaleX(1)}
@@ -385,7 +391,7 @@ nav{display:flex;align-items:center;justify-content:space-between;height:70px;ma
 .safety-stats{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
 .s-stat{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:24px;text-align:center;opacity:0;transform:translateY(20px);transition:all .5s var(--ease)}
 .s-stat.visible{opacity:1;transform:translateY(0)}
-.s-stat .n{font-family:'Playfair Display',serif;font-size:42px;font-weight:700;color:var(--gold-light);line-height:1;margin-bottom:6px}
+.s-stat .n{font-family:'Playfair Display',serif;font-size:42px;font-weight:700;color:var(--orange-soft);line-height:1;margin-bottom:6px}
 .s-stat .l{font-size:12px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.07em;line-height:1.5}
 
 /* ── COST CALCULATOR ── */
@@ -420,7 +426,7 @@ nav{display:flex;align-items:center;justify-content:space-between;height:70px;ma
 .tc:hover{transform:translateY(-4px);box-shadow:var(--sh);border-color:transparent}
 .tc-quote{position:absolute;top:20px;right:22px;font-family:'Playfair Display',serif;font-size:72px;color:var(--beige-dark);line-height:1;font-weight:700;transition:color .2s}
 .tc:hover .tc-quote{color:var(--spa-pale)}
-.tc-stars{color:var(--gold);font-size:15px;letter-spacing:2px;margin-bottom:14px}
+.tc-stars{color:var(--orange);font-size:15px;letter-spacing:2px;margin-bottom:14px}
 .tc-video-badge{display:inline-flex;align-items:center;gap:6px;background:var(--spa-pale);color:var(--spa);font-size:11px;font-weight:700;padding:4px 10px;border-radius:100px;margin-bottom:10px;letter-spacing:.04em}
 .tc-video-badge svg{width:12px;height:12px}
 .tc p{font-size:14px;color:var(--text-mid);line-height:1.72;margin-bottom:18px;position:relative;z-index:1}
@@ -435,10 +441,10 @@ nav{display:flex;align-items:center;justify-content:space-between;height:70px;ma
 .cta-bg-circles{position:absolute;inset:0;pointer-events:none}
 .cbc{position:absolute;border-radius:50%;border:1px solid rgba(77,127,128,.12);animation:cbc-pulse 8s ease-in-out infinite}
 .cta-block .container{position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:0 24px}
-.cta-block .sec-eye{justify-content:center;color:var(--gold-light)}
-.cta-block .sec-eye::before{background:var(--gold-light)}
+.cta-block .sec-eye{justify-content:center;color:var(--orange-soft)}
+.cta-block .sec-eye::before{background:var(--orange-soft)}
 .cta-block h2{font-size:clamp(38px,6vw,74px);color:#fff;letter-spacing:-.03em;margin-bottom:18px}
-.cta-block h2 em{font-style:italic;color:var(--gold-light)}
+.cta-block h2 em{font-style:italic;color:var(--orange-soft)}
 .cta-block p{font-size:18px;color:rgba(255,255,255,.66);margin-bottom:48px;max-width:500px;margin-left:auto;margin-right:auto;line-height:1.7}
 .cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 .cta-card-row{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:960px;margin:60px auto 0}
@@ -608,7 +614,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
         <li><a href="/contact.html">Contact</a></li>
       </ul>
     </li>
-    <li><a href="/builds.html" style="color:var(--gold)">Builds <span style="font-size:10px;background:var(--gold);color:var(--navy);padding:2px 8px;border-radius:100px;margin-left:4px;font-weight:700">SOON</span></a></li>
+    <li><a href="/builds.html" style="color:var(--orange)">Builds <span style="font-size:10px;background:var(--orange);color:var(--navy);padding:2px 8px;border-radius:100px;margin-left:4px;font-weight:700">SOON</span></a></li>
   </ul>
   <div class="mobile-cta-wrap">
     <a href="/contact.html">Request a Free Consultation</a>
@@ -621,11 +627,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
   <nav>
     <a href="/" class="logo" aria-label="Level Access Baths Home">
       <!-- LAB Monogram -->
-      <img src="/logo-monogram-navy.png" alt="LAB" width="78" height="30" style="display:block;flex-shrink:0">
-      <div style="border-left:1.5px solid rgba(197,165,90,.35);padding-left:12px;margin-left:4px">
-        <div class="logo-name">LEVEL ACCESS BATHS</div>
-        <span class="logo-sub">LIVE WITHOUT LIMITS</span>
-      </div>
+      <img src="/logo-full-navy.png" alt="Level Access Baths" style="height:40px;width:auto;display:block;flex-shrink:0">
     </a>
     <ul class="nav-links">
       <li>
@@ -667,9 +669,9 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
           <li><a href="/contact.html">Contact</a></li>
         </ul>
       </li>
-      <li><a href="/builds.html" style="color:var(--gold)!important;font-weight:600!important">Builds <span style="font-size:9px;background:var(--gold);color:var(--navy);padding:2px 7px;border-radius:100px;font-weight:700;letter-spacing:.06em;vertical-align:middle;margin-left:2px">COMING SOON</span></a></li>
+      <li><a href="/builds.html" style="color:var(--text-light)!important;font-weight:500!important">Builds <span style="font-size:8.5px;background:var(--beige);color:var(--text-light);padding:2px 7px;border-radius:100px;font-weight:700;letter-spacing:.06em;vertical-align:middle;margin-left:2px;border:1px solid var(--border)">SOON</span></a></li>
       <li><a href="#quote" class="nav-cta">Free Consultation</a></li>
-      <li><a href="/portal.html" style="display:inline-flex;align-items:center;gap:6px;background:rgba(197,165,90,.12);border:1px solid rgba(197,165,90,.3);color:var(--gold);padding:7px 14px;border-radius:100px;font-size:12.5px;font-weight:700">
+      <li><a href="/portal.html" style="display:inline-flex;align-items:center;gap:6px;background:rgba(239,90,12,.12);border:1px solid rgba(239,90,12,.3);color:var(--orange);padding:7px 14px;border-radius:100px;font-size:12.5px;font-weight:700">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>My Project</a></li>
     </ul>
     <button class="hbg" aria-label="Menu"><span></span><span></span><span></span></button>
@@ -688,9 +690,9 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
   <canvas class="hero-canvas" id="heroCanvas"></canvas>
   <div class="hero-overlay"></div>
   <div class="hero-content">
-    <div class="hero-pill"><span></span>Omaha & Council Bluffs · Owner-Installed · 500+ Showers Completed</div>
-    <h1>Independent Living<br>Starts with the <em>Right Shower</em></h1>
-    <p>Level Access Baths specializes in zero-entry showers and aging-in-place bathroom design — installed personally by the owner, backed by a lifetime warranty, and built to keep you or your loved one living safely at home.</p>
+    <div class="hero-pill"><span></span>Omaha &amp; Council Bluffs · 500+ showers installed</div>
+    <h1>A shower you can<br>step into <em>safely</em></h1>
+    <p>We replace dangerous tubs and step-over showers with barrier-free, walk-in showers built for people who want to stay in their own home. Most jobs are done in a day or two. Every one is backed by a lifetime leak-free warranty.</p>
     <div class="hero-btns">
       <a href="#quote" class="btn-spa ripple-btn">
         Request a Free In-Home Consultation
@@ -732,9 +734,9 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
 <!-- DISCOVER QUIZ -->
 <section class="quiz-sec" id="quiz">
   <div class="quiz-inner">
-    <div class="sec-eye rev">Personalize Your Journey</div>
-    <h2 class="sec-title rev">Discover Your Perfect Shower</h2>
-    <p class="sec-sub rev">Tell us what matters most and we'll show you the solutions built exactly for you.</p>
+    <div class="sec-eye rev">Where to start</div>
+    <h2 class="sec-title rev">Tell us what you're dealing with</h2>
+    <p class="sec-sub rev">Pick what sounds closest to your situation and we'll point you to the right option. No wrong answers here.</p>
     <div class="quiz-grid rev">
       <button class="quiz-chip active" data-quiz="safety">
         <div class="quiz-chip-icon">🛡️</div>
@@ -767,7 +769,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
       </div>
       <div>
         <h3 id="quizTitle">Zero-Entry Shower Systems</h3>
-        <p id="quizDesc">The safest shower design available — completely barrier-free with no threshold to step over. Perfect for anyone prioritizing fall prevention without sacrificing a premium look. Our solid surface systems come with a lifetime leak-free warranty.</p>
+        <p id="quizDesc">The floor runs flat into the shower with nothing to step over, so a wheelchair or walker rolls straight in. It is the safest layout we build, and with solid-surface walls there is no grout to fail. Lifetime leak-free warranty on every one.</p>
         <a href="#quote" class="quiz-cta-link">Get My Free Consultation →</a>
       </div>
     </div>
@@ -784,9 +786,9 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
 <!--<section class="ba-sec" id="gallery">
   <div class="ba-inner">
     <div class="ba-header rev">
-      <div class="sec-eye" style="justify-content:center">Real Transformations</div>
-      <h2 class="sec-title">See the Before &amp; After Difference</h2>
-      <p class="sec-sub">Drag the slider to reveal how we transform ordinary — and unsafe — bathrooms into elegant, accessible spaces.</p>
+      <div class="sec-eye" style="justify-content:center">Our work</div>
+      <h2 class="sec-title">Real jobs, before and after</h2>
+      <p class="sec-sub">Drag the slider on any of these to see the old bathroom and the finished one. These are our projects, not stock photos.</p>
     </div>
     <div class="ba-tabs rev">
       <button class="ba-tab active" data-ba="tub">Tub-to-Shower</button>
@@ -808,8 +810,8 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
   <div class="prod-inner">
     <div class="rev">
       <div class="sec-eye">Our Solutions</div>
-      <h2 class="sec-title">Shower Solutions for Every Home</h2>
-      <p class="sec-sub" style="max-width:520px">From simple safety upgrades to full accessible remodels — every solution is built to last a lifetime.</p>
+      <h2 class="sec-title">What we install</h2>
+      <p class="sec-sub" style="max-width:520px">From a single grab-bar package to a full accessible remodel. Here's what each one is and who it tends to fit.</p>
     </div>
     <div class="prod-grid">
       <a href="/zero-entry-showers" class="pc rev">
@@ -821,7 +823,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
         <div class="pc-ripple"><div class="pc-ripple-ring" style="width:80px;height:80px;top:10px;left:10px;animation-delay:0s"></div></div>
         <div class="pc-body">
           <h3>Zero-Entry Showers</h3>
-          <div class="pc-desc">A completely barrier-free entrance — no threshold to step over. The gold standard for accessibility, safety, and modern luxury. Built with solid surface panels that are waterproof for life.</div>
+          <div class="pc-desc">No curb, no threshold, nothing to step over. The floor runs straight into the shower, so a walker or wheelchair rolls right in. Built with solid-surface panels, so there is no grout to scrub and nothing to leak.</div>
           <span class="pc-link">Explore option →</span>
         </div>
       </a>
@@ -832,7 +834,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
         </div>
         <div class="pc-body">
           <h3>Low-Threshold Showers</h3>
-          <div class="pc-desc">A modest curb that dramatically reduces step height while containing water. An ideal balance of safety and function for many households.</div>
+          <div class="pc-desc">A low 2-to-4 inch curb instead of a tub wall. Easier and safer to step over, and it keeps water in without a door. A good middle option when a full curbless shower is not needed.</div>
           <span class="pc-link">Explore option →</span>
         </div>
       </a>
@@ -844,7 +846,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
         </div>
         <div class="pc-body">
           <h3>Tub-to-Shower Conversions</h3>
-          <div class="pc-desc">Remove an old, underused bathtub and replace it with a spacious, functional walk-in shower that maximizes your bathroom space and daily usability.</div>
+          <div class="pc-desc">We pull the old tub, including cast iron, and put in a walk-in shower. Most people stopped taking baths years ago and climb over that tub wall every day. This gets rid of it.</div>
           <span class="pc-link">Explore option →</span>
         </div>
       </a>
@@ -855,7 +857,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
         </div>
         <div class="pc-body">
           <h3>Walk-In Shower Systems</h3>
-          <div class="pc-desc">Custom-sized solid surface systems built for beauty and durability. Minimal grout lines, zero mold risk, and a spa-like appearance that's easy to clean.</div>
+          <div class="pc-desc">Solid-surface walls cut to fit your space. No tile, no grout lines, nothing for mold to grow in. Wipe them down and they look new. Add a glass door or keep it curtain-ready.</div>
           <span class="pc-link">Explore option →</span>
         </div>
       </a>
@@ -867,7 +869,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
         </div>
         <div class="pc-body">
           <h3>Grab Bars &amp; Safety Features</h3>
-          <div class="pc-desc">Strategically placed grab bars, fold-down benches, handheld showerheads, and non-slip surfaces — the details that dramatically reduce daily fall risk.</div>
+          <div class="pc-desc">Grab bars anchored into real backing, not just drywall. Fold-down seats, handheld wands on a slide bar, slip-resistant floors. Small changes that prevent the fall in the first place.</div>
           <span class="pc-link">Explore option →</span>
         </div>
       </a>
@@ -878,7 +880,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
         </div>
         <div class="pc-body">
           <h3>Full Accessible Remodels</h3>
-          <div class="pc-desc">A complete bathroom transformation — shower, flooring, fixtures, layout — designed from the ground up for independence, safety, and enduring style.</div>
+          <div class="pc-desc">Shower, flooring, toilet, vanity, lighting, layout. When the whole bathroom needs to work for someone with limited mobility, we handle all of it as one job.</div>
           <span class="pc-link">Explore option →</span>
         </div>
       </a>
@@ -892,8 +894,8 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
   <div class="safety-inner">
     <div class="safety-left">
       <div class="sec-eye rev">Bathroom Safety Matters</div>
-      <h2 class="rev">The Features That Keep Your Family Safe</h2>
-      <p class="rev">Falls in the bathroom are the leading cause of in-home injuries for adults over 65. The right design changes everything — and they don't have to look institutional.</p>
+      <h2 class="rev">What actually makes a bathroom safer</h2>
+      <p class="rev">The bathroom is where most falls at home happen for people over 65. A few specific changes cut that risk way down, and none of them have to look like a hospital.</p>
       <div class="safety-features">
         <div class="sf">
           <div class="sf-icon">
@@ -901,7 +903,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
           </div>
           <div>
             <h4>Zero-Threshold Entry</h4>
-            <p>Eliminates the #1 fall hazard — the step in and out of a traditional tub or raised shower.</p>
+            <p>Gets rid of the single biggest hazard: lifting a leg over a tub wall on a wet surface.</p>
           </div>
         </div>
         <div class="sf">
@@ -910,7 +912,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
           </div>
           <div>
             <h4>Integrated Seating &amp; Benches</h4>
-            <p>Built-in fold-down or fixed seating so bathing never requires balancing on one foot.</p>
+            <p>A built-in seat so you are not balancing on one foot to wash. Folds up out of the way when you do not need it.</p>
           </div>
         </div>
         <div class="sf">
@@ -919,7 +921,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
           </div>
           <div>
             <h4>Strategically Placed Grab Bars</h4>
-            <p>Professionally positioned grab bars that provide support exactly where it's needed most.</p>
+            <p>Grab bars placed where you actually reach for them, anchored into blocking rated to hold real weight.</p>
           </div>
         </div>
         <div class="sf">
@@ -928,7 +930,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
           </div>
           <div>
             <h4>Non-Slip Surface Technology</h4>
-            <p>Textured, grip-optimized floor materials that remain safe even when wet — without ugly mats.</p>
+            <p>A slip-resistant shower floor that stays grippy when wet. No rubber mats sliding around.</p>
           </div>
         </div>
       </div>
@@ -953,7 +955,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
         </div>
       </div>
       <div style="margin-top:20px;padding:28px;background:rgba(77,127,128,.12);border:1px solid rgba(77,127,128,.25);border-radius:var(--r)" class="rev">
-        <p style="font-size:14px;color:rgba(255,255,255,.75);line-height:1.75;margin-bottom:16px"><strong style="color:#fff">Level Access Baths designs every bathroom</strong> with both safety and beauty in mind — so your accessible bathroom looks like a luxury spa, not a hospital room.</p>
+        <p style="font-size:14px;color:rgba(255,255,255,.75);line-height:1.75;margin-bottom:16px"><strong style="color:#fff">We build these to look like a bathroom you'd want</strong>, not a medical room. Clean lines, modern fixtures, no clinical grab-bar-and-beige look.</p>
         <a href="#quote" class="btn-spa ripple-btn" style="font-size:14px;padding:13px 22px">Book My Free Safety Assessment</a>
       </div>
     </div>
@@ -965,17 +967,17 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
   <div class="safety-bg"></div>
   <div class="safety-inner">
     <div class="safety-left">
-      <div class="sec-eye rev" style="color:var(--gold-light)">Why Level Access Baths</div>
-      <h2 class="rev" style="color:#fff">What Makes Us Different from the National Brands</h2>
-      <p class="rev" style="color:rgba(255,255,255,.65);line-height:1.8">The big accessible bathroom chains are mostly run by private equity. Their focus is completing jobs and moving on. Ours is making sure your needs are actually met — and that the person who shows up to your home knows exactly what they're doing.</p>
+      <div class="sec-eye rev" style="color:var(--orange-soft)">Why Level Access Baths</div>
+      <h2 class="rev" style="color:#fff">Why go with us over a national brand</h2>
+      <p class="rev" style="color:rgba(255,255,255,.65);line-height:1.8">Most of the big accessible-bath chains are owned by private equity now. They run on quotas and completion rates. We don't. This company was started by someone who installed these showers for one of those brands for years, got tired of the corner-cutting, and left to do it right.</p>
       <div class="safety-features">
         <div class="sf">
           <div class="sf-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M20 7H4a2 2 0 00-2 2v6a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><path d="M16 3v4M8 3v4M12 12h.01"/></svg>
           </div>
           <div>
-            <h4>Owner-Installed. Every Job.</h4>
-            <p>The person you speak with is the person who installs your shower. No handoffs, no strangers, no surprises.</p>
+            <h4>Founder-led, built to one standard</h4>
+            <p>Every job is held to the standard the owner set installing 500+ of these himself. No rotating subs who have never done an accessible shower.</p>
           </div>
         </div>
         <div class="sf">
@@ -983,8 +985,8 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
             <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
           </div>
           <div>
-            <h4>500+ Showers of Hands-On Experience</h4>
-            <p>Our installer has personally completed over 500 accessible shower projects — including years working inside the national brand system. We know the process inside out.</p>
+            <h4>500+ showers of real experience</h4>
+            <p>Years inside the national-brand system, 500-plus showers in. We have seen the subfloor surprises, the tight hallways, the old plumbing. Very little catches us off guard.</p>
           </div>
         </div>
         <div class="sf">
@@ -992,8 +994,8 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
             <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
           </div>
           <div>
-            <h4>Locally Owned. No Investors. No Quotas.</h4>
-            <p>We're not beholden to corporate benchmarks or investor returns. Every decision we make is centered on doing right by the homeowner — full stop.</p>
+            <h4>Local. No investors, no quotas</h4>
+            <p>Nobody is pushing us to hit a monthly number or upsell you on things you do not need. We would rather do fewer jobs and get them right.</p>
           </div>
         </div>
         <div class="sf">
@@ -1001,8 +1003,8 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
             <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
           </div>
           <div>
-            <h4>Specialist, Not Generalist</h4>
-            <p>We do one thing: accessible bathroom design and installation. That focus means better outcomes, fewer mistakes, and a result you'll live confidently with for years.</p>
+            <h4>We only do accessible baths</h4>
+            <p>This is not a side service we tacked on. Accessible showers and aging-in-place bathrooms are the whole business, which is why we are good at them.</p>
           </div>
         </div>
       </div>
@@ -1026,7 +1028,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
           <div class="l">Adults 65+ fall<br>each year at home</div>
         </div>
       </div>
-      <div style="margin-top:20px;padding:28px;background:rgba(197,165,90,.1);border:1px solid rgba(197,165,90,.25);border-radius:var(--r)" class="rev">
+      <div style="margin-top:20px;padding:28px;background:rgba(239,90,12,.1);border:1px solid rgba(239,90,12,.25);border-radius:var(--r)" class="rev">
         <p style="font-size:14px;color:rgba(255,255,255,.8);line-height:1.8;margin-bottom:16px">"The big national brands aren't bad — I know their systems from the inside. But when private equity is running the show, the customer's needs come second to the completion rate. We built Level Access Baths to do it differently."</p>
         <p style="font-size:12px;color:rgba(255,255,255,.4);letter-spacing:.06em;text-transform:uppercase;margin-bottom:20px">— Josh Tripp, Founder, Level Access Baths</p>
         <a href="#quote" class="btn-spa ripple-btn" style="font-size:14px;padding:13px 22px">Schedule My Free Consultation</a>
@@ -1039,12 +1041,12 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
     <div class="calc-text rev">
       <div class="sec-eye">Transparent Pricing</div>
       <h2>What Does a Bathroom Remodel Actually Cost?</h2>
-      <p>One of the biggest frustrations homeowners have is getting a quote only after sitting through a long sales presentation. That's not how we work. Use this tool to get a real ballpark — then book a free in-home visit with a local Accessibility Specialist for your exact all-in price.</p>
+      <p>Nobody should have to sit through a two-hour pitch just to find out what a shower costs. Use this to get a rough range right now. When you are ready, we come measure in person and give you one flat price for the whole job.</p>
       <div class="calc-promise">
-        <div class="cp"><div class="cp-check"><svg viewBox="0 0 12 12" fill="none" stroke="#fff" stroke-width="2.5"><path d="M2 6l3 3 5-5"/></svg></div>A real all-in price from a specialist who measures your space — no bait pricing</div>
-        <div class="cp"><div class="cp-check"><svg viewBox="0 0 12 12" fill="none" stroke="#fff" stroke-width="2.5"><path d="M2 6l3 3 5-5"/></svg></div>Lifetime warranty is included in every install price</div>
-        <div class="cp"><div class="cp-check"><svg viewBox="0 0 12 12" fill="none" stroke="#fff" stroke-width="2.5"><path d="M2 6l3 3 5-5"/></svg></div>Veteran &amp; senior discounts available — just ask</div>
-        <div class="cp"><div class="cp-check"><svg viewBox="0 0 12 12" fill="none" stroke="#fff" stroke-width="2.5"><path d="M2 6l3 3 5-5"/></svg></div>Free in-home consultation for your exact scope &amp; price</div>
+        <div class="cp"><div class="cp-check"><svg viewBox="0 0 12 12" fill="none" stroke="#fff" stroke-width="2.5"><path d="M2 6l3 3 5-5"/></svg></div>One flat price for the whole job, measured in person, not a teaser number</div>
+        <div class="cp"><div class="cp-check"><svg viewBox="0 0 12 12" fill="none" stroke="#fff" stroke-width="2.5"><path d="M2 6l3 3 5-5"/></svg></div>Lifetime leak-free warranty included, not an add-on</div>
+        <div class="cp"><div class="cp-check"><svg viewBox="0 0 12 12" fill="none" stroke="#fff" stroke-width="2.5"><path d="M2 6l3 3 5-5"/></svg></div>Veteran and senior pricing available</div>
+        <div class="cp"><div class="cp-check"><svg viewBox="0 0 12 12" fill="none" stroke="#fff" stroke-width="2.5"><path d="M2 6l3 3 5-5"/></svg></div>The in-home visit and quote are free, with no obligation</div>
       </div>
     </div>
     <div class="calc-card rev" id="calcCard">
@@ -1084,9 +1086,9 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
       <div class="calc-result" id="calcResult">
         <div class="calc-result-range" id="calcRange">$10,000 – $15,000</div>
         <div class="calc-result-label">Estimated Investment Range</div>
-        <div class="calc-result-monthly" id="calcMonthly" style="color:var(--text-light);font-size:13px">Ranges vary by scope, materials &amp; site conditions</div>
+        <div class="calc-result-monthly" id="calcMonthly" style="color:var(--text-light);font-size:13px">Depends on size, materials, and what we find on site</div>
         <a href="#quote" class="btn-spa ripple-btn">Get My Exact Free Quote →</a>
-        <div class="calc-disclaimer">*This tool provides rough ranges only. Your free in-home consultation will produce an exact, no-obligation quote tailored to your bathroom and goals.</div>
+        <div class="calc-disclaimer">*This is a ballpark only. The real number comes from measuring your bathroom in person, and it is free.</div>
       </div>
     </div>
   </div>
@@ -1099,7 +1101,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
       <div class="sec-eye" style="justify-content:center">Homeowner Stories</div>
       <h2 class="sec-title">Real Results. Real Families.</h2>
       <div style="display:inline-flex;align-items:center;gap:8px;margin-top:8px;font-size:13px;color:var(--text-mid)">
-        <span style="color:var(--gold)">★★★★★</span>
+        <span style="color:var(--orange)">★★★★★</span>
         <span>Rated 5.0 on Google</span>
       </div>
     </div>
@@ -1153,9 +1155,9 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
   <div class="cta-bg-circles" id="ctaBgCircles"></div>
   <div class="container">
     <div class="rev">
-      <div class="sec-eye">Locally Owned · No Investors · No Quotas</div>
-      <h2>The Person Who Quotes You<br><em>Installs Your Shower</em></h2>
-      <p>No call centers. No strangers showing up unannounced. At Level Access Baths, the person who installs your shower is invested in the outcome from the very first conversation.</p>
+      <div class="sec-eye">Local · No investors · No quotas</div>
+      <h2>Built by one installer,<br>held to <em>one standard</em></h2>
+      <p>The owner installed accessible showers for a national brand for years, then left to do it right. That same standard carries through every job we take, whether he is holding the drill or training the person who is.</p>
       <div class="cta-btns">
         <a href="#quote" class="btn-spa ripple-btn">Schedule My Free Consultation</a>
         <a href="#calc" class="btn-ghost">Estimate My Investment</a>
@@ -1216,22 +1218,22 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
     </div>
     <div class="rev">
       <div style="background:var(--navy);border-radius:var(--rl);padding:40px;color:#fff">
-        <div style="font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:20px">We Partner With</div>
+        <div style="font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--orange);margin-bottom:20px">We Partner With</div>
         <div style="display:flex;flex-direction:column;gap:14px">
           <div style="display:flex;align-items:center;gap:14px;padding:14px;background:rgba(255,255,255,.05);border-radius:10px;border:1px solid rgba(255,255,255,.08)">
-            <div style="width:38px;height:38px;background:rgba(197,165,90,.2);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0">🏥</div>
+            <div style="width:38px;height:38px;background:rgba(239,90,12,.2);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0">🏥</div>
             <div><div style="font-size:14px;font-weight:600;color:#fff;margin-bottom:2px">Occupational Therapists</div><div style="font-size:12px;color:rgba(255,255,255,.5)">Home modification assessments &amp; implementation</div></div>
           </div>
           <div style="display:flex;align-items:center;gap:14px;padding:14px;background:rgba(255,255,255,.05);border-radius:10px;border:1px solid rgba(255,255,255,.08)">
-            <div style="width:38px;height:38px;background:rgba(197,165,90,.2);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0">🏠</div>
+            <div style="width:38px;height:38px;background:rgba(239,90,12,.2);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0">🏠</div>
             <div><div style="font-size:14px;font-weight:600;color:#fff;margin-bottom:2px">Discharge Planners</div><div style="font-size:12px;color:rgba(255,255,255,.5)">Hospital &amp; rehab facility transitions to home</div></div>
           </div>
           <div style="display:flex;align-items:center;gap:14px;padding:14px;background:rgba(255,255,255,.05);border-radius:10px;border:1px solid rgba(255,255,255,.08)">
-            <div style="width:38px;height:38px;background:rgba(197,165,90,.2);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0">🩺</div>
+            <div style="width:38px;height:38px;background:rgba(239,90,12,.2);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0">🩺</div>
             <div><div style="font-size:14px;font-weight:600;color:#fff;margin-bottom:2px">Home Health Coordinators</div><div style="font-size:12px;color:rgba(255,255,255,.5)">Ongoing home safety &amp; modification support</div></div>
           </div>
           <div style="display:flex;align-items:center;gap:14px;padding:14px;background:rgba(255,255,255,.05);border-radius:10px;border:1px solid rgba(255,255,255,.08)">
-            <div style="width:38px;height:38px;background:rgba(197,165,90,.2);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0">⭐</div>
+            <div style="width:38px;height:38px;background:rgba(239,90,12,.2);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0">⭐</div>
             <div><div style="font-size:14px;font-weight:600;color:#fff;margin-bottom:2px">Senior Living Advisors</div><div style="font-size:12px;color:rgba(255,255,255,.5)">Supporting aging-in-place alternatives to assisted living</div></div>
           </div>
         </div>
@@ -1278,38 +1280,38 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
 
 <!-- LEVEL ACCESS BUILDS TEASER -->
 <section style="background:var(--dark);padding:80px 0;position:relative;overflow:hidden">
-  <div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(197,165,90,.06) 0%,transparent 60%);pointer-events:none"></div>
+  <div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(239,90,12,.06) 0%,transparent 60%);pointer-events:none"></div>
   <div class="builds-teaser-grid" style="max-width:1200px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;position:relative;z-index:1">
     <div>
-      <div style="display:inline-flex;align-items:center;gap:8px;background:rgba(197,165,90,.12);border:1px solid rgba(197,165,90,.3);color:var(--gold-light);padding:5px 14px;border-radius:100px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:20px">
-        <span style="width:6px;height:6px;background:var(--gold-light);border-radius:50%;display:inline-block;animation:pulse 2s ease-in-out infinite"></span>
+      <div style="display:inline-flex;align-items:center;gap:8px;background:rgba(239,90,12,.12);border:1px solid rgba(239,90,12,.3);color:var(--orange-soft);padding:5px 14px;border-radius:100px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:20px">
+        <span style="width:6px;height:6px;background:var(--orange-soft);border-radius:50%;display:inline-block;animation:pulse 2s ease-in-out infinite"></span>
         Coming Soon
       </div>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:clamp(36px,5vw,60px);color:#fff;letter-spacing:-.02em;line-height:1.1;margin-bottom:16px">Thinking About a <em style="font-style:italic;color:var(--gold-light)">Forever Home?</em></h2>
+      <h2 style="font-family:'Cormorant Garamond',serif;font-size:clamp(36px,5vw,60px);color:#fff;letter-spacing:-.02em;line-height:1.1;margin-bottom:16px">Thinking About a <em style="font-style:italic;color:var(--orange-soft)">Forever Home?</em></h2>
       <p style="font-size:16px;color:rgba(255,255,255,.65);line-height:1.8;margin-bottom:28px">Level Access Builds is our next chapter — zero-entry, single-level homes designed for independent living from day one. Small footprints. Big designs. Built right.</p>
-      <a href="/builds.html" style="display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:var(--navy);padding:14px 28px;border-radius:12px;font-size:15px;font-weight:700;text-decoration:none;transition:all .25s" onmouseover="this.style.background='#fff'" onmouseout="this.style.background='var(--gold)'">
+      <a href="/builds.html" style="display:inline-flex;align-items:center;gap:10px;background:var(--orange);color:var(--navy);padding:14px 28px;border-radius:12px;font-size:15px;font-weight:700;text-decoration:none;transition:all .25s" onmouseover="this.style.background='#fff'" onmouseout="this.style.background='var(--orange)'">
         See What's Coming
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
       </a>
     </div>
     <div style="background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:36px;position:relative">
-      <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold),transparent);border-radius:20px 20px 0 0"></div>
-      <div style="font-size:9.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:rgba(197,165,90,.6);margin-bottom:20px">Design Philosophy</div>
+      <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--orange),transparent);border-radius:20px 20px 0 0"></div>
+      <div style="font-size:9.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:rgba(239,90,12,.6);margin-bottom:20px">Design Philosophy</div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
         <div>
-          <div style="font-family:'Cormorant Garamond',serif;font-size:40px;font-weight:700;color:#fff;line-height:1;margin-bottom:4px">0<span style="font-size:18px;color:var(--gold)">in</span></div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:40px;font-weight:700;color:#fff;line-height:1;margin-bottom:4px">0<span style="font-size:18px;color:var(--orange)">in</span></div>
           <div style="font-size:12px;color:rgba(255,255,255,.4);line-height:1.5">Entry threshold.<br>Every door. Every time.</div>
         </div>
         <div>
-          <div style="font-family:'Cormorant Garamond',serif;font-size:40px;font-weight:700;color:#fff;line-height:1;margin-bottom:4px">1<span style="font-size:18px;color:var(--gold)">fl</span></div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:40px;font-weight:700;color:#fff;line-height:1;margin-bottom:4px">1<span style="font-size:18px;color:var(--orange)">fl</span></div>
           <div style="font-size:12px;color:rgba(255,255,255,.4);line-height:1.5">Single-level living.<br>No stairs. No compromises.</div>
         </div>
         <div style="margin-top:6px">
-          <div style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:700;color:#fff;line-height:1;margin-bottom:4px">Small<span style="font-size:14px;color:var(--gold)">sqft</span></div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:700;color:#fff;line-height:1;margin-bottom:4px">Small<span style="font-size:14px;color:var(--orange)">sqft</span></div>
           <div style="font-size:12px;color:rgba(255,255,255,.4);line-height:1.5">Efficient footprint.<br>Nothing wasted.</div>
         </div>
         <div style="margin-top:6px">
-          <div style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:700;color:#fff;line-height:1;margin-bottom:4px">Built<span style="font-size:14px;color:var(--gold)">right</span></div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:700;color:#fff;line-height:1;margin-bottom:4px">Built<span style="font-size:14px;color:var(--orange)">right</span></div>
           <div style="font-size:12px;color:rgba(255,255,255,.4);line-height:1.5">Designed for aging<br>in place from day one.</div>
         </div>
       </div>
@@ -1323,7 +1325,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
     <div class="form-text rev">
       <div class="sec-eye">Get Started</div>
       <h2>Let's Talk About Your Bathroom.</h2>
-      <p>Free. No obligation. No sales pressure. Just an honest conversation about what you need — and whether we're the right fit to help you get there.</p>
+      <p>Free, no obligation. Just a straight conversation about what you need and whether we're the right ones to do it.</p>
       <div class="form-promises">
         <div class="fp">You will always hear directly from our team — not a call center</div>
         <div class="fp">Free in-home assessment — we come to you</div>
@@ -1388,8 +1390,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
   <div class="ft">
     <div class="ft-brand">
       <div style="margin-bottom:16px">
-        <img src="/logo-monogram-white.png" alt="LAB" width="78" height="30" style="display:block;flex-shrink:0">
-        <div style="font-family:'DM Sans','Outfit',sans-serif;font-size:11px;font-weight:700;letter-spacing:.2em;color:rgba(255,255,255,.55);margin-top:8px">LIVE WITHOUT LIMITS</div>
+        <img src="/logo-full-reversed.png" alt="Level Access Baths" style="width:210px;height:auto;display:block">
       </div>
       <p>Creating safe, beautiful bathrooms for homeowners across Greater Omaha — specializing in zero-entry showers, tub-to-shower conversions, and aging-in-place solutions.</p>
       <div class="ft-contact">
@@ -1522,7 +1523,7 @@ ssEls.forEach(el=>ssObs.observe(el));
 
 // ── QUIZ ──
 const quizData={
-  safety:{title:'Zero-Entry Shower Systems',desc:'The safest shower design available — completely barrier-free with no threshold to step over. Perfect for anyone prioritizing fall prevention without sacrificing a premium look. Backed by a lifetime leak-free warranty.',img:'/hero-zero-entry.jpg'},
+  safety:{title:'Zero-Entry Shower Systems',desc:'The safest layout we build. Floor runs flat into the shower, nothing to step over, nothing to trip on. Solid-surface walls with no grout, backed by a lifetime leak-free warranty.',img:'/hero-zero-entry.jpg'},
   luxury:{title:'Premium Walk-In Shower Systems',desc:'Spa-quality solid surface panels in a range of premium finishes and textures. Minimal grout lines, zero mold risk, and a stunning aesthetic that elevates your entire home. Our most popular luxury upgrade.',img:'/service-walk-in.jpg'},
   accessibility:{title:'Full ADA Accessible Bathrooms',desc:'Comprehensive accessible design from layout to fixtures. Wide entries, roll-in capability, properly placed grab bars, adjustable showerheads, and non-slip surfaces — built to ADA guidelines and adapted to your personal style.',img:'/service-full-remodel.jpg'},
   tub:{title:'Tub-to-Shower Conversions',desc:"Remove an old, underused bathtub and replace it with a spacious, functional walk-in shower. We handle everything — demo, waterproofing, panels, and fixtures. Most conversions are completed in just 1–2 days.",img:'/service-tub-to-shower.jpg'},

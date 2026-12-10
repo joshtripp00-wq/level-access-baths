@@ -9,12 +9,7 @@
   <nav id="shared-nav">
     <div class="nav-inner">
       <a href="/index.html" class="nav-logo" aria-label="Level Access Baths Home">
-        <img src="/logo-monogram-navy.png" alt="LAB" width="78" height="30" style="display:block;flex-shrink:0">
-        <div class="nav-logo-divider"></div>
-        <div class="nav-logo-text">
-          <span class="brand">LEVEL ACCESS BATHS</span>
-          <span class="tag">LIVE WITHOUT LIMITS</span>
-        </div>
+        <img src="/logo-full-navy.png" alt="Level Access Baths" style="height:38px;width:auto;display:block;flex-shrink:0">
       </a>
       <ul class="nav-links">
         <li>
@@ -63,7 +58,7 @@
             <li><a href="/contact.html">Contact</a></li>
           </ul>
         </li>
-        <li><a href="/builds.html" style="color:var(--gold);font-weight:600">Builds <span style="font-size:9px;background:var(--gold);color:var(--navy);padding:2px 7px;border-radius:100px;font-weight:700;letter-spacing:.06em;vertical-align:middle;margin-left:2px">Coming Soon</span></a></li>
+        <li><a href="/builds.html" style="color:var(--text-light);font-weight:500">Builds <span style="font-size:8.5px;background:var(--beige);color:var(--text-light);padding:2px 7px;border-radius:100px;font-weight:700;letter-spacing:.06em;vertical-align:middle;margin-left:2px;border:1px solid var(--border)">Soon</span></a></li>
       <li><a href="/contact.html" class="nav-cta-btn">Free Consultation</a></li>
       <li><a href="/portal.html" style="display:inline-flex;align-items:center;gap:6px;background:rgba(197,165,90,.12);border:1px solid rgba(197,165,90,.3);color:var(--gold);padding:7px 14px;border-radius:100px;font-size:12.5px;font-weight:700">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>My Project</a></li>
@@ -96,7 +91,7 @@
   <footer id="shared-footer">
     <div class="footer-grid">
       <div>
-        <img src="/logo-full-reversed.png" alt="Level Access Baths" style="width:180px;height:auto;display:block;margin-bottom:4px">
+        <img src="/logo-full-reversed.png" alt="Level Access Baths" style="width:210px;height:auto;display:block;margin-bottom:10px">
         
         <p class="ft-brand-p">Omaha's accessible bathroom specialist. Zero-entry showers, tub-to-shower conversions, and aging-in-place design — owner-installed, backed by a lifetime warranty.</p>
         <div class="ft-contact">
