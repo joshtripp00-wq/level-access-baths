@@ -275,7 +275,8 @@ img { max-width: 100%; display: block; }
 .photo-label { position: absolute; bottom: 8px; left: 8px; background: rgba(0,0,0,.55); color: #fff; font-size: 10.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 3px 9px; border-radius: 100px; }
 .photo-upload { border: 2px dashed var(--border); border-radius: var(--r); padding: 32px; text-align: center; cursor: pointer; transition: all .2s; background: var(--cream); }
 .photo-upload:hover { border-color: var(--navy); background: var(--beige); }
-.photo-upload-icon { font-size: 32px; margin-bottom: 10px; }
+.photo-upload-icon { margin-bottom: 10px; color: var(--gold); display:flex; justify-content:center; }
+.photo-upload-icon svg { width: 34px; height: 34px; }
 .photo-upload p { font-size: 13.5px; color: var(--text-light); }
 .photo-upload strong { color: var(--navy); }
 
@@ -358,7 +359,8 @@ img { max-width: 100%; display: block; }
    MISC UTILITIES
 ══════════════════════════════ */
 .empty-state { text-align: center; padding: 48px 24px; color: var(--text-muted); }
-.empty-state-icon { font-size: 40px; margin-bottom: 12px; }
+.empty-state-icon { margin-bottom: 14px; color: var(--text-light); display:flex; justify-content:center; }
+.empty-state-icon svg { width: 40px; height: 40px; }
 .empty-state p { font-size: 14px; line-height: 1.65; }
 .divider { height: 1px; background: var(--border); margin: 20px 0; }
 .text-gold { color: var(--orange); }
@@ -550,7 +552,7 @@ img { max-width: 100%; display: block; }
               <span class="badge" id="estimate-status-badge">Pending Review</span>
             </div>
             <div id="estimate-content">
-              <div class="empty-state"><div class="empty-state-icon">📋</div><p>Your estimate hasn't been added yet.<br>We'll notify you as soon as it's ready.</p></div>
+              <div class="empty-state"><div class="empty-state-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3a2 2 0 014 0" transform="translate(-1 0)"/><rect x="9" y="2" width="6" height="3" rx="1"/><path d="M9 11h6M9 15h4"/></svg></div><p>Your estimate hasn't been added yet.<br>We'll notify you as soon as it's ready.</p></div>
             </div>
           </div>
         </div>
@@ -568,7 +570,7 @@ img { max-width: 100%; display: block; }
               <span class="badge" id="contract-badge">Awaiting Signature</span>
             </div>
             <div id="contract-section">
-              <div class="empty-state"><div class="empty-state-icon">📄</div><p>Your contract will appear here once your estimate is approved.</p></div>
+              <div class="empty-state"><div class="empty-state-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg></div><p>Your contract will appear here once your estimate is approved.</p></div>
             </div>
           </div>
         </div>
@@ -594,7 +596,7 @@ img { max-width: 100%; display: block; }
         <div class="portal-body">
           <div class="card">
             <div id="photo-gallery-content">
-              <div class="empty-state"><div class="empty-state-icon">📸</div><p>Photos will appear here as your project progresses.</p></div>
+              <div class="empty-state"><div class="empty-state-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg></div><p>Photos will appear here as your project progresses.</p></div>
             </div>
           </div>
         </div>
@@ -860,7 +862,7 @@ img { max-width: 100%; display: block; }
       </div>
       <div class="form-group"><label>Caption (optional)</label><input type="text" id="photo-caption" placeholder="Describe this photo..."></div>
       <div class="photo-upload" onclick="document.getElementById('photo-file').click()">
-        <div class="photo-upload-icon">📷</div>
+        <div class="photo-upload-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg></div>
         <p><strong>Click to select photos</strong><br>JPG, PNG up to 10MB</p>
         <input type="file" id="photo-file" accept="image/*" multiple style="display:none" onchange="handlePhotoSelect(this)">
       </div>
@@ -1096,7 +1098,7 @@ async function loadCustomerPhotos(projectId) {
   const container = document.getElementById('photo-gallery-content');
   document.getElementById('ov-photos').textContent = photos ? photos.length : '0';
   if (!photos || photos.length === 0) {
-    container.innerHTML = '<div class="empty-state"><div class="empty-state-icon">📸</div><p>Photos will appear here as your project progresses.</p></div>';
+    container.innerHTML = '<div class="empty-state"><div class="empty-state-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg></div><p>Photos will appear here as your project progresses.</p></div>';
     return;
   }
   container.innerHTML = '<div class="photo-grid">' + photos.map(p => `
@@ -1395,7 +1397,7 @@ async function loadAdminDashboard() {
 function renderAdminProjectList(containerId, projects) {
   const container = document.getElementById(containerId);
   if (!container) return;
-  if (!projects.length) { container.innerHTML = '<div class="empty-state"><div class="empty-state-icon">📋</div><p>No projects yet.<br>Add your first customer to get started.</p></div>'; return; }
+  if (!projects.length) { container.innerHTML = '<div class="empty-state"><div class="empty-state-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3a2 2 0 014 0" transform="translate(-1 0)"/><rect x="9" y="2" width="6" height="3" rx="1"/><path d="M9 11h6M9 15h4"/></svg></div><p>No projects yet.<br>Add your first customer to get started.</p></div>'; return; }
   container.innerHTML = projects.map(p => `
     <div class="project-row" onclick="openProjectDetail('${p.id}')">
       <div class="project-av">${(p.customer_name||'?')[0].toUpperCase()}</div>

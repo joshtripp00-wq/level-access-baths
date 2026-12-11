@@ -24,13 +24,17 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="shared.css">
 <style>
-.page-hero{background:var(--navy);padding:96px 0 72px;position:relative;overflow:hidden}
-.page-hero-inner{max-width:900px;margin:0 auto;padding:0 24px;position:relative;z-index:1}
-.page-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--orange);margin-bottom:16px}
-.page-eyebrow::before{content:'';width:18px;height:2px;background:var(--orange)}
-.page-hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(38px,5.5vw,62px);color:#fff;letter-spacing:-.02em;line-height:1.12;margin-bottom:18px}
+.page-hero{--hero-img:url('/service-walk-in.jpg');background:var(--navy);padding:0;position:relative;overflow:hidden;min-height:clamp(420px,52vh,560px);display:flex;align-items:flex-end}
+.page-hero-photo{position:absolute;inset:0;background:var(--hero-img) center/cover no-repeat;z-index:0}
+.page-hero-overlay{position:absolute;inset:0;z-index:1;background:radial-gradient(135% 120% at 2% 92%,rgba(20,29,51,.9) 0%,rgba(20,29,51,.66) 28%,rgba(20,29,51,.26) 46%,rgba(20,29,51,.05) 62%)}
+.page-hero-inner{max-width:1120px;margin:0 auto;padding:0 clamp(24px,5vw,56px) clamp(44px,6vw,72px);position:relative;z-index:2;width:100%}
+.page-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:500;letter-spacing:.01em;text-transform:none;color:rgba(255,255,255,.9);margin-bottom:16px}
+.page-eyebrow::before{content:'';width:26px;height:2px;background:var(--orange)}
+.page-hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(40px,5.5vw,66px);color:#fff;letter-spacing:-.02em;line-height:1.08;margin-bottom:18px;max-width:18ch}
 .page-hero h1 em{font-style:italic;color:var(--orange-soft)}
-.page-hero p{font-size:17px;color:rgba(255,255,255,.72);max-width:620px;line-height:1.75}
+.page-hero p{font-size:18px;color:rgba(255,255,255,.92);max-width:56ch;line-height:1.65}
+@media (prefers-reduced-motion:no-preference){.page-hero-photo{animation:phDrift 26s ease-in-out infinite alternate}}
+@keyframes phDrift{from{transform:scale(1.04)}to{transform:scale(1.1)}}
 .svc-body{max-width:760px;margin:0 auto;padding:72px 24px}
 .svc-body h2{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3.5vw,40px);color:var(--navy);letter-spacing:-.015em;line-height:1.2;margin:48px 0 16px}
 .svc-body h2:first-child{margin-top:0}
@@ -69,6 +73,8 @@
 </head>
 <body>
 <div class="page-hero">
+  <div class="page-hero-photo"></div>
+  <div class="page-hero-overlay"></div>
   <div class="page-hero-inner">
     <span class="page-eyebrow">Walk-In Showers</span>
     <h1>Walk-in <em>showers</em></h1>

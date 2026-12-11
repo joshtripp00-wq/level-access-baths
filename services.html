@@ -23,11 +23,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="shared.css">
 <style>
-.page-hero{background:var(--navy);padding:100px 0 80px;position:relative;overflow:hidden}
-.page-hero::before{content:'';position:absolute;inset:0;background:url('/service-safety-accessories.jpg') center/cover;opacity:.08}
-.page-hero-inner{max-width:1100px;margin:0 auto;padding:0 24px;position:relative;z-index:1}
-.page-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--orange);margin-bottom:16px}
-.page-eyebrow::before{content:'';width:18px;height:2px;background:var(--orange)}
+.page-hero{background:var(--navy);padding:0;position:relative;overflow:hidden;min-height:clamp(420px,52vh,560px);display:flex;align-items:flex-end}
+.page-hero::before{content:'';position:absolute;inset:0;background:url('/service-full-remodel.jpg') center/cover no-repeat;z-index:0}
+.page-hero::after{content:'';position:absolute;inset:0;z-index:1;background:radial-gradient(135% 120% at 2% 92%,rgba(20,29,51,.9) 0%,rgba(20,29,51,.66) 28%,rgba(20,29,51,.26) 46%,rgba(20,29,51,.05) 62%)}
+.page-hero-inner{max-width:1120px;margin:0 auto;padding:0 clamp(24px,5vw,56px) clamp(44px,6vw,72px);position:relative;z-index:2;width:100%}
+.page-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:500;letter-spacing:.01em;text-transform:none;color:rgba(255,255,255,.9);margin-bottom:16px}
+.page-eyebrow::before{content:'';width:26px;height:2px;background:var(--orange)}
 .service-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
 .service-block{padding:72px;border-bottom:1px solid var(--border)}
 .service-block:nth-child(odd){border-right:1px solid var(--border)}
@@ -55,7 +56,7 @@
 
 <section class="page-hero">
   <div class="page-hero-inner">
-    <div class="page-eyebrow">What We Do</div>
+    <div class="page-eyebrow">What we do</div>
     <h1 style="font-family:'Cormorant Garamond',serif;font-size:clamp(42px,6vw,72px);color:#fff;letter-spacing:-.02em;line-height:1.1;margin-bottom:20px">Everything we <em style="font-style:italic;color:var(--orange-soft)">build</em></h1>
     <p style="font-size:17px;color:rgba(255,255,255,.7);max-width:560px;line-height:1.75">Everything here comes down to the same thing: a bathroom someone can use safely on their own, that still looks like a bathroom you would pick on purpose.</p>
   </div>
