@@ -6,6 +6,7 @@
 
   // ── NAV HTML ──
   const navHTML = `
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <nav id="shared-nav">
     <div class="nav-inner">
       <a href="/index.html" class="nav-logo" aria-label="Level Access Baths Home">
@@ -44,7 +45,7 @@
           <ul class="nav-drop">
             <li><a href="/pricing.html">Cost Guide</a></li>
             <li><a href="/pricing.html#calculator">Instant Estimate</a></li>
-            <li><a href="/pricing#financing">Financing Options</a></li>
+            <li><a href="/pricing.html#financing">Financing Options</a></li>
             <li><a href="/contact.html">Get My Exact Quote</a></li>
           </ul>
         </li>
@@ -60,7 +61,7 @@
         </li>
         <li><a href="/builds.html" style="color:var(--text-light);font-weight:500">Builds <span style="font-size:8.5px;background:var(--beige);color:var(--text-light);padding:2px 7px;border-radius:100px;font-weight:700;letter-spacing:.06em;vertical-align:middle;margin-left:2px;border:1px solid var(--border)">Soon</span></a></li>
       <li><a href="/contact.html" class="nav-cta-btn">Free Consultation</a></li>
-      <li><a href="/portal.html" style="display:inline-flex;align-items:center;gap:6px;background:rgba(197,165,90,.12);border:1px solid rgba(197,165,90,.3);color:var(--gold);padding:7px 14px;border-radius:100px;font-size:12.5px;font-weight:700">
+      <li><a href="/portal.html" style="display:inline-flex;align-items:center;gap:6px;background:rgba(239,90,12,.1);border:1px solid rgba(239,90,12,.3);color:var(--orange);padding:7px 14px;border-radius:100px;font-size:12.5px;font-weight:700">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>My Project</a></li>
       </ul>
       <button class="nav-hbg" id="navHbg" aria-label="Open menu">
@@ -93,11 +94,11 @@
       <div>
         <img src="/logo-full-reversed.png" alt="Level Access Baths" style="width:210px;height:auto;display:block;margin-bottom:10px">
         
-        <p class="ft-brand-p">Omaha's accessible bathroom specialist. Zero-entry showers, tub-to-shower conversions, and aging-in-place design — owner-installed, backed by a lifetime warranty.</p>
+        <p class="ft-brand-p">Omaha's accessible-bathroom specialist for people who want to keep living safely and comfortably at home. Zero-entry showers, tub-to-shower conversions, and aging-in-place design, backed by a written leak-free installation warranty.</p>
         <div class="ft-contact">
-          <a href="tel:+14022348757">📞 (402) 234-8757</a>
-          <a href="mailto:hello@levelaccessbaths.com">✉ hello@levelaccessbaths.com</a>
-          <a href="/about.html#service-area">📍 Omaha, NE &amp; Surrounding Areas</a>
+          <a href="tel:+14022348757"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:6px"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>(402) 234-8757</a>
+          <a href="mailto:hello@levelaccessbaths.com"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:6px"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg>hello@levelaccessbaths.com</a>
+          <a href="/about.html#service-area"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:6px"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>Omaha, NE &amp; Surrounding Areas</a>
         </div>
         <div class="ft-socials">
         </div>
@@ -127,6 +128,7 @@
         <ul>
           <li><a href="/about.html">Our Story</a></li>
           <li><a href="/about.html#service-area">Service Area</a></li>
+          <li><a href="/warranty.html">Our Warranty</a></li>
           <li><a href="/gallery.html">Gallery</a></li>
           <li><a href="/contact.html">Contact</a></li>
           <li><a href="/contact.html">Free Consultation</a></li>
@@ -139,7 +141,7 @@
       <p>© 2026 Level Access Baths. All rights reserved. · <a href="/privacy.html" style="color:rgba(255,255,255,.3);transition:color .2s" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,.3)'">Privacy Policy</a></p>
       <div class="ft-badge">
         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        Lifetime Leak-Free Warranty · Omaha, NE
+<a href="/warranty.html" style="color:inherit;text-decoration:none">Lifetime Leak-Free Installation Warranty</a> · Omaha, NE
       </div>
     </div>
   </footer>`;
@@ -147,6 +149,17 @@
   // Inject nav
   const navPlaceholder = document.getElementById('nav-placeholder');
   if (navPlaceholder) navPlaceholder.outerHTML = navHTML;
+
+  // Give the skip-link a target: first content block after the nav
+  if (!document.getElementById('main-content')) {
+    const navEl = document.getElementById('shared-nav');
+    let target = navEl ? navEl.nextElementSibling : null;
+    // skip the mobile-nav overlay if it is the immediate sibling
+    while (target && (target.classList.contains('mobile-nav-overlay') || target.id === 'mobileNav')) {
+      target = target.nextElementSibling;
+    }
+    if (target) { target.id = 'main-content'; target.setAttribute('tabindex', '-1'); }
+  }
 
   // Inject footer
   const footerPlaceholder = document.getElementById('footer-placeholder');

@@ -76,9 +76,9 @@
       "@type": "OfferCatalog",
       "name": "Accessible Bathroom Services",
       "itemListElement": [
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Zero-Entry Shower Installation", "description": "Barrier-free shower design with no threshold for maximum safety and accessibility"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Zero-Entry Shower Installation", "description": "Barrier-free shower design with no threshold to step over, for easier and more accessible use"}},
         {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Tub-to-Shower Conversion", "description": "Complete bathtub removal and replacement with a walk-in shower system"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "ADA Bathroom Remodeling", "description": "ADA-compliant accessible bathroom design for veterans and individuals with disabilities"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "ADA Bathroom Remodeling", "description": "Accessible bathroom design, built to ADA guidelines where the project calls for it, for veterans and individuals with disabilities"}},
         {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Aging-in-Place Bathroom Design", "description": "Proactive bathroom modifications to support independent living at home"}},
         {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Grab Bar Installation", "description": "Professionally anchored grab bars, benches, and safety accessories"}},
         {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Walk-In Shower Upgrade", "description": "Solid surface shower system replacement for safety and modernization"}}
@@ -97,7 +97,7 @@
       "https://g.page/levelaccessbaths"
     ],
     "knowsAbout": ["Accessible Bathroom Design","Zero-Entry Showers","Aging-in-Place Modifications","ADA Compliance","Tub-to-Shower Conversions","Grab Bar Installation","Solid Surface Shower Systems","Barrier-Free Design"],
-    "award": "500+ Accessible Showers Installed",
+    "award": "500+ accessible showers completed over the founder’s career",
     "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "Accessible Bathroom Installation Expertise"}
   },
   {
@@ -122,17 +122,17 @@
       {
         "@type": "Question",
         "name": "What is a zero-entry shower?",
-        "acceptedAnswer": {"@type": "Answer", "text": "A zero-entry shower (also called a barrier-free shower) has no curb, lip, or threshold to step over. This eliminates the most common bathroom fall hazard. It is the safest shower design available and is ideal for aging-in-place, ADA compliance, and anyone with mobility challenges."}
+        "acceptedAnswer": {"@type": "Answer", "text": "A zero-entry shower (also called a barrier-free shower) has no curb, lip, or threshold to step over, which removes one of the most common trip points in a bathroom. It is a popular choice for aging-in-place and for anyone with mobility challenges, and it can be built to accessible design specifications."}
       },
       {
         "@type": "Question",
         "name": "Do you offer a warranty on accessible shower installations?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Yes. Level Access Baths provides a lifetime leak-free warranty on every shower installation. If you ever experience a leak related to our work, we return and fix it at no charge."}
+        "acceptedAnswer": {"@type": "Answer", "text": "Level Access Baths provides a lifetime leak-free installation warranty on the shower systems we install. If a shower we installed leaks because of our workmanship, we return and fix it. The complete written terms are part of your project contract."}
       },
       {
         "@type": "Question",
         "name": "Who installs the showers at Level Access Baths?",
-        "acceptedAnswer": {"@type": "Answer", "text": "Level Access Baths is an owner-operated business. The owner has personally installed over 500 accessible showers, including years of experience with national bathroom remodeling companies. Every installation is completed by our experienced team — not subcontractors."}
+        "acceptedAnswer": {"@type": "Answer", "text": "Level Access Baths is a founder-led business. Over his career, founder Josh Tripp has worked on more than 500 accessible shower projects, including years with national bathroom remodeling companies. LAB installations are completed by our own trained team held to that standard, not by rotating subcontractors."}
       }
     ]
   },
@@ -390,7 +390,7 @@ nav{display:flex;align-items:center;justify-content:space-between;height:70px;ma
 .s-stat{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:24px;text-align:center;opacity:0;transform:translateY(20px);transition:all .5s var(--ease)}
 .s-stat.visible{opacity:1;transform:translateY(0)}
 .s-stat .n{font-family:'Playfair Display',serif;font-size:42px;font-weight:700;color:var(--orange-soft);line-height:1;margin-bottom:6px}
-.s-stat .l{font-size:12px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.07em;line-height:1.5}
+.s-stat .l{font-size:12px;color:rgba(255,255,255,.62);text-transform:uppercase;letter-spacing:.07em;line-height:1.5}
 
 /* ── COST CALCULATOR ── */
 .calc-sec{background:var(--beige);padding:100px 0}
@@ -584,6 +584,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
 </style>
 </head>
 <body>
+<a href="#main-content" class="skip-link">Skip to main content</a>
 
 <!-- MOBILE NAV OVERLAY -->
 <div class="mobile-nav-overlay" id="mobileNav">
@@ -685,7 +686,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
 </header>
 
 <!-- HERO CINEMATIC -->
-<section class="hero" id="hero">
+<section class="hero" id="hero"><span id="main-content" tabindex="-1"></span>
   <div class="hero-video-wrap">
     <div class="hero-photo"></div>
   </div>
@@ -705,7 +706,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
       <span class="hero-finder-label">I'm looking for</span>
       <select class="hero-finder-select" id="heroFinderSelect">
         <option value="">— select what fits you best —</option>
-        <option value="safety">A safer shower — eliminate fall risk</option>
+        <option value="safety">A safer shower — reduce fall hazards</option>
         <option value="tub">To remove my bathtub</option>
         <option value="aging">To plan for aging in place</option>
         <option value="ada">ADA or fully accessible design</option>
@@ -767,7 +768,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
       </div>
       <div>
         <h3 id="quizTitle">Zero-Entry Shower Systems</h3>
-        <p id="quizDesc">The floor runs flat into the shower with nothing to step over, so a wheelchair or walker rolls straight in. It is the safest layout we build, and with solid-surface walls there is no grout to fail. Lifetime leak-free warranty on every one.</p>
+        <p id="quizDesc">The floor runs flat into the shower with nothing to step over, so a wheelchair or walker rolls straight in. It removes the tub wall you would otherwise climb over, and with solid-surface walls there is no grout to fail. Warranty details are provided in writing with your quote.</p>
         <a href="#quote" class="quiz-cta-link">Get My Free Consultation →</a>
       </div>
     </div>
@@ -871,7 +872,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
         </div>
         <div class="pc-body">
           <h3>Grab Bars &amp; Safety Features</h3>
-          <div class="pc-desc">Grab bars anchored into real backing, not just drywall. Fold-down seats, handheld wands on a slide bar, slip-resistant floors. Small changes that prevent the fall in the first place.</div>
+          <div class="pc-desc">Grab bars anchored into real backing, not just drywall. Fold-down seats, handheld wands on a slide bar, slip-resistant floors. Small changes that reduce the everyday hazards in a bathroom.</div>
           <span class="pc-link">See this option →</span>
         </div>
       </a>
@@ -940,25 +941,26 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
     <div>
       <div class="safety-stats">
         <div class="s-stat">
-          <div class="n" data-count="800">800</div>
-          <div class="l">Americans treated for<br>bathroom falls every hour</div>
+          <div class="n">234K</div>
+          <div class="l">Bathroom injuries treated<br>in U.S. ERs each year</div>
         </div>
         <div class="s-stat">
           <div class="n">80%</div>
-          <div class="l">of falls are<br>preventable by design</div>
+          <div class="l">Of bathroom injuries<br>are caused by falls</div>
         </div>
         <div class="s-stat">
-          <div class="n" data-count="93">93</div>
-          <div class="l">% of seniors want<br>to age at home</div>
+          <div class="n">3 in 4</div>
+          <div class="l">Adults 50+ want to<br>stay in their own home</div>
         </div>
         <div class="s-stat">
           <div class="n">$0</div>
-          <div class="l">Consultation —<br>always free, always honest</div>
+          <div class="l">In-home consultation —<br>always free</div>
         </div>
       </div>
+      <p style="font-size:11.5px;color:rgba(255,255,255,.6);margin-top:12px;line-height:1.5">Sources: CDC (bathroom injuries, ~234,000/yr; falls cause ~80% of them); AARP Home &amp; Community Preferences Survey (adults 50+ who want to stay home).</p>
       <div style="margin-top:20px;padding:28px;background:rgba(239,90,12,.12);border:1px solid rgba(239,90,12,.25);border-radius:var(--r)" class="rev">
         <p style="font-size:14px;color:rgba(255,255,255,.75);line-height:1.75;margin-bottom:16px"><strong style="color:#fff">We build these to look like a bathroom you'd want</strong>, not a medical room. Clean lines, modern fixtures, no clinical grab-bar-and-beige look.</p>
-        <a href="#quote" class="btn-spa ripple-btn" style="font-size:14px;padding:13px 22px">Book My Free Safety Assessment</a>
+        <a href="#quote" class="btn-spa ripple-btn" style="font-size:14px;padding:13px 22px">Book My Free In-Home Visit</a>
       </div>
     </div>
   </div>
@@ -979,7 +981,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
           </div>
           <div>
             <h4>Founder-led, built to one standard</h4>
-            <p>Every job is held to the standard the owner set installing 500+ of these himself. No rotating subs who have never done an accessible shower.</p>
+            <p>Every job is held to the standard the founder set over 500-plus installs across his career. Our own trained team does the work full time — no rotating subs who have never done an accessible shower.</p>
           </div>
         </div>
         <div class="sf">
@@ -988,7 +990,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
           </div>
           <div>
             <h4>500+ showers of real experience</h4>
-            <p>Years inside the national-brand system, 500-plus showers in. We have seen the subfloor surprises, the tight hallways, the old plumbing. Very little catches us off guard.</p>
+            <p>Years inside the national-brand system, 500-plus showers into the founder’s career. We have seen the subfloor surprises, the tight hallways, the old plumbing. Very little catches us off guard.</p>
           </div>
         </div>
         <div class="sf">
@@ -1019,15 +1021,15 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
         </div>
         <div class="s-stat">
           <div class="n">80%</div>
-          <div class="l">Of bathroom falls are<br>preventable by design</div>
+          <div class="l">Of bathroom injuries<br>are caused by falls</div>
         </div>
         <div class="s-stat">
-          <div class="n" data-count="93">93</div>
-          <div class="l">% of seniors want<br>to age at home</div>
+          <div class="n">3 in 4</div>
+          <div class="l">Adults 50+ want to<br>stay in their own home</div>
         </div>
         <div class="s-stat">
-          <div class="n">1 in 3</div>
-          <div class="l">Adults 65+ fall<br>each year at home</div>
+          <div class="n">1 in 4</div>
+          <div class="l">Adults 65+ fall<br>each year (CDC)</div>
         </div>
       </div>
       <div style="margin-top:20px;padding:28px;background:rgba(239,90,12,.1);border:1px solid rgba(239,90,12,.25);border-radius:var(--r)" class="rev">
@@ -1046,7 +1048,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
       <p>Nobody should have to sit through a two-hour pitch just to find out what a shower costs. Use this to get a rough range right now. When you are ready, we come measure in person and give you one flat price for the whole job.</p>
       <div class="calc-promise">
         <div class="cp"><div class="cp-check"><svg viewBox="0 0 12 12" fill="none" stroke="#fff" stroke-width="2.5"><path d="M2 6l3 3 5-5"/></svg></div>One flat price for the whole job, measured in person, not a teaser number</div>
-        <div class="cp"><div class="cp-check"><svg viewBox="0 0 12 12" fill="none" stroke="#fff" stroke-width="2.5"><path d="M2 6l3 3 5-5"/></svg></div>Lifetime leak-free warranty included, not an add-on</div>
+        <div class="cp"><div class="cp-check"><svg viewBox="0 0 12 12" fill="none" stroke="#fff" stroke-width="2.5"><path d="M2 6l3 3 5-5"/></svg></div>Lifetime leak-free installation warranty included</div>
         <div class="cp"><div class="cp-check"><svg viewBox="0 0 12 12" fill="none" stroke="#fff" stroke-width="2.5"><path d="M2 6l3 3 5-5"/></svg></div>Veteran and senior pricing available</div>
         <div class="cp"><div class="cp-check"><svg viewBox="0 0 12 12" fill="none" stroke="#fff" stroke-width="2.5"><path d="M2 6l3 3 5-5"/></svg></div>The in-home visit and quote are free, with no obligation</div>
       </div>
@@ -1082,7 +1084,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
         <div class="calc-opts">
           <button class="calc-opt sel" data-cat="access" data-val="0">Basic Safety</button>
           <button class="calc-opt" data-cat="access" data-val="1">Full Accessible</button>
-          <button class="calc-opt" data-cat="access" data-val="2">ADA Compliant</button>
+          <button class="calc-opt" data-cat="access" data-val="2">Full accessible / ADA-level</button>
         </div>
       </div>
       <div class="calc-result" id="calcResult">
@@ -1102,10 +1104,11 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
         <div class="rev" style="text-align:center">
       <div class="sec-eye" style="justify-content:center">Homeowner Stories</div>
       <h2 class="sec-title">What homeowners say</h2>
-      <div style="display:inline-flex;align-items:center;gap:8px;margin-top:8px;font-size:13px;color:var(--text-mid)">
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Level+Access+Baths+Council+Bluffs" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;margin-top:8px;font-size:13px;color:var(--text-mid);text-decoration:none">
         <span style="color:var(--orange)">★★★★★</span>
-        <span>Rated 5.0 on Google</span>
-      </div>
+        <span style="border-bottom:1px solid var(--border)">Read our reviews on Google</span>
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="opacity:.6"><path d="M7 17L17 7M17 7H9M17 7v8"/></svg>
+      </a>
     </div>
     <div class="test-grid">
       <div class="tc rev">
@@ -1158,8 +1161,8 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
   <div class="container">
     <div class="rev">
       <div class="sec-eye">Local · No investors · No quotas</div>
-      <h2>Built by one installer,<br>held to <em>one standard</em></h2>
-      <p>The owner installed accessible showers for a national brand for years, then left to do it right. That same standard carries through every job we take, whether he is holding the drill or training the person who is.</p>
+      <h2>Founder-led,<br>held to <em>one standard</em></h2>
+      <p>A bathroom planned around how you move, installed with care, priced in writing, and supported after the job is done. Our founder installed accessible showers for a national brand for years, then left to do it right &mdash; and that standard carries through every job, whether he is holding the drill or training the person who is.</p>
       <div class="cta-btns">
         <a href="#quote" class="btn-spa ripple-btn">Schedule My Free Consultation</a>
         <a href="#calc" class="btn-ghost">Estimate My Investment</a>
@@ -1250,7 +1253,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
     <div class="trust-scroll rev">
       <div class="tb">
         <div class="tb-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
-        <div class="tb-text"><strong>Lifetime Warranty</strong><span>Leak-free, guaranteed</span></div>
+        <div class="tb-text"><strong>Lifetime Warranty</strong><span>Leak-free installation</span></div>
       </div>
       <div class="tb">
         <div class="tb-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M20 7H4a2 2 0 00-2 2v6a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><circle cx="12" cy="12" r="2"/></svg></div>
@@ -1258,7 +1261,7 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
       </div>
       <div class="tb">
         <div class="tb-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
-        <div class="tb-text"><strong>500+ Installs</strong><span>Owner experience</span></div>
+        <div class="tb-text"><strong>500+ Installs</strong><span>Founder’s career experience</span></div>
       </div>
       <div class="tb">
         <div class="tb-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg></div>
@@ -1443,9 +1446,9 @@ footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px}
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
         Lifetime Leak-Free Warranty
       </div>
-      <div style="display:flex;gap:16px;font-size:12px;color:rgba(255,255,255,.3)">
+      <div style="display:flex;gap:16px;font-size:12px;color:rgba(255,255,255,.55)">
         <a href="/privacy.html" style="color:rgba(255,255,255,.3);transition:color .2s" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,.3)'">Privacy</a>
-        <a href="/privacy.html" style="color:rgba(255,255,255,.3);transition:color .2s" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,.3)'">Terms</a>
+        <a href="/warranty.html" style="color:rgba(255,255,255,.3);transition:color .2s" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='rgba(255,255,255,.3)'">Warranty</a>
       </div>
     </div>
   </div>
@@ -1505,7 +1508,7 @@ ssEls.forEach(el=>ssObs.observe(el));
 
 // ── QUIZ ──
 const quizData={
-  safety:{title:'Zero-Entry Shower Systems',desc:'The safest layout we build. Floor runs flat into the shower, nothing to step over, nothing to trip on. Solid-surface walls with no grout, backed by a lifetime leak-free warranty.',img:'/hero-zero-entry.jpg'},
+  safety:{title:'Zero-Entry Shower Systems',desc:'Floor runs flat into the shower, nothing to step over. Solid-surface walls with no grout to fail. Warranty details provided in writing with your quote.',img:'/hero-zero-entry.jpg'},
   luxury:{title:'Premium Walk-In Shower Systems',desc:'Spa-quality solid surface panels in a range of premium finishes and textures. Minimal grout lines, zero mold risk, and a stunning aesthetic that elevates your entire home. Our most popular luxury upgrade.',img:'/service-walk-in.jpg'},
   accessibility:{title:'Full ADA Accessible Bathrooms',desc:'Comprehensive accessible design from layout to fixtures. Wide entries, roll-in capability, properly placed grab bars, adjustable showerheads, and non-slip surfaces — built to ADA guidelines and adapted to your personal style.',img:'/service-full-remodel.jpg'},
   tub:{title:'Tub-to-Shower Conversions',desc:"Remove an old, underused bathtub and replace it with a spacious, functional walk-in shower. We handle everything — demo, waterproofing, panels, and fixtures. Most conversions are completed in just 1–2 days.",img:'/service-tub-to-shower.jpg'},

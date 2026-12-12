@@ -150,10 +150,20 @@
             <option>Not Sure — I Need Guidance</option>
           </select>
         </div>
-        <div class="fg-item full"><label>Tell Us More (Optional)</label><textarea name="message" placeholder="Describe your situation, timeline, mobility needs, or any questions you have..."></textarea></div>
+        <div class="fg-item">
+          <label>Best Way to Reach You</label>
+          <select name="preferred-contact">
+            <option value="">No preference</option>
+            <option>Phone call</option>
+            <option>Text message</option>
+            <option>Email</option>
+          </select>
+        </div>
+        <div class="fg-item"><label>Best Time to Reach You <span style="color:var(--text-muted);font-weight:400">(optional)</span></label><input type="text" name="best-time" placeholder="e.g. weekday mornings"></div>
+        <div class="fg-item full"><label>Tell Us About Your Project <span style="color:var(--text-muted);font-weight:400">(optional)</span></label><textarea name="message" placeholder="What you're hoping to do, your timeline, or any questions. No need to share medical or health details here — we'll talk through what matters at your visit."></textarea></div>
         <div class="fg-item full">
           <button type="submit" class="submit-btn">Request My Free Consultation →</button>
-          <p class="form-note">We respond within 1 business day. Your information is never sold or shared.</p>
+          <p class="form-note">Fields marked required must be filled in. We respond within 1 business day, and we'll reach out the way you asked. Please don't include sensitive medical details in this form — your information is never sold or shared.</p>
         </div>
       </div>
     </form>
